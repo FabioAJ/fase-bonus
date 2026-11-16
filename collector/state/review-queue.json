@@ -310,32 +310,22 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "934f011e67583195",
+    "candidate_id": "a434550adeec0eee",
     "source_ids": [
       "bhtec"
     ],
-    "url": "https://bhtec.org.br/2026/08/11/bh-tec-reune-hospitais-para-transformar-desafios-do-sus-em-agenda-de-inovacao/",
-    "label": "/2026/08/11/bh-tec-reune-hospitais-para-transformar-desafios-do-sus-em-agenda-de-inovacao/",
+    "url": "https://bhtec.org.br/2021/01/14/e-hoje-webinar-tira-duvidassobre-o-edital-do-seed-edicao-especial/",
+    "label": "/2021/01/14/e-hoje-webinar-tira-duvidassobre-o-edital-do-seed-edicao-especial/",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "5f2ea2dcfb0ee242",
+    "candidate_id": "c009da1de05f4bd1",
     "source_ids": [
       "bhtec"
     ],
-    "url": "https://bhtec.org.br/2026/10/09/ia-na-pratica-empresas-da-comunidade-bh-tec-compartilham-aplicacoes-e-desafios-da-inteligencia-artificial/",
-    "label": "/2026/10/09/ia-na-pratica-empresas-da-comunidade-bh-tec-compartilham-aplicacoes-e-desafios-da-inteligencia-artificial/",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "617561823fe56919",
-    "source_ids": [
-      "bhtec"
-    ],
-    "url": "https://bhtec.org.br/2025/09/07/mercado-net-zero-o-meio-por-onde-o-impacto-acontece-conheca-a-startup-que-transforma-carbono-em-oportunidades/",
-    "label": "Mercado Net Zero: ‘O meio por onde o impacto acontece’, conheça a startup que transforma carbono em oportunidades",
+    "url": "https://bhtec.org.br/2026/03/10/sexta-no-parque-recebe-edicao-especial-para-apresentar-novo-edital-que-vai-impulsionar-ambientes-de-inovacao-em-minas/",
+    "label": "Sexta no Parque recebe edição especial para apresentar novo edital que vai impulsionar ambientes de inovação em Minas",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -620,6 +610,36 @@
     "kind": "candidate_or_listing"
   },
   {
+    "candidate_id": "c833a5db64023a3f",
+    "source_ids": [
+      "secultgo"
+    ],
+    "url": "https://goias.gov.br/cultura/tags/premio-jaburu/",
+    "label": "Prêmio Jaburu",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "1eda57e116310629",
+    "source_ids": [
+      "secultgo"
+    ],
+    "url": "https://goias.gov.br/cultura/secult-divulga-resultado-final-de-habilitacao-dos-suplentes-do-edital-natal-do-bem-2026/",
+    "label": "/cultura/secult-divulga-resultado-final-de-habilitacao-dos-suplentes-do-edital-natal-do-bem-2026/",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "4d41f5512bc5f88b",
+    "source_ids": [
+      "secultgo"
+    ],
+    "url": "https://goias.gov.br/cultura/secult-goias-divulga-chamada-de-suplentes-do-edital-de-formacao-cultural-da-pnab-2026/",
+    "label": "/cultura/secult-goias-divulga-chamada-de-suplentes-do-edital-de-formacao-cultural-da-pnab-2026/",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
     "candidate_id": "4405ee2652cd32b0",
     "source_ids": [
       "secultmg"
@@ -696,36 +716,6 @@
     ],
     "url": "https://www.secult.mg.gov.br/documentos-administrativos/termos-de-fomento",
     "label": "Termos de Fomento",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "f06f730fa018e12e",
-    "source_ids": [
-      "secultmg"
-    ],
-    "url": "https://www.secult.mg.gov.br/noticias-artigos/8877-secretaria-de-estado-de-cultura-e-turismo-abre-inscricoes-para-os-auloes-do-turismo-do-2-semestre-de-2026",
-    "label": "Notícias    Secretaria de Estado de Cultura e Turismo abre inscrições para os Aulões do Turismo do 2º semestre de 2026     03 Novembro 2026   Iniciativa retorna em novembro com foc",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "e2da61bbe02c6c03",
-    "source_ids": [
-      "secultmg"
-    ],
-    "url": "https://www.secult.mg.gov.br/noticias-artigos/8875-turismo-mineiro-em-expansao-governo-de-minas-mira-novos-mercados-no-btm-2026",
-    "label": "Notícias    Turismo mineiro em expansão: Governo de Minas mira novos mercados no BTM 2026     22 Outubro 2026   Com destinos estratégicos, experiências autênticas e a força da Cozi",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "bff4694bdedb4641",
-    "source_ids": [
-      "secultmg"
-    ],
-    "url": "https://www.secult.mg.gov.br/noticias-artigos/8874-governo-de-minas-destinara-r-8-milhoes-a-edital-inedito-para-o-jequitinhonha",
-    "label": "Notícias    Governo de Minas destinará R$ 8 milhões a edital inédito para o Jequitinhonha     21 Outubro 2026   Pela primeira vez, a Secult-MG lançará um edital exclusivo para a re",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -1020,6 +1010,26 @@
     "kind": "document"
   },
   {
+    "candidate_id": "d2df2867240191c3",
+    "source_ids": [
+      "mincintercambio"
+    ],
+    "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-em-andamento/edital-de-intercambio-cultural-circulacao-e-participacao-audiovisual-no-exterior/resultados_edital_de_intercambio_cultural_circulacao_e_participacao_audiovisual_no_exterior.pdf",
+    "label": "Resultado Preliminar da 3ª Reunião de Enquadramento e Qualificação (propostas inscritas de 14 de julho a 27 de julho)",
+    "requires_review": true,
+    "kind": "document"
+  },
+  {
+    "candidate_id": "ca4ca85d91797b73",
+    "source_ids": [
+      "mincintercambio"
+    ],
+    "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-em-andamento/edital-de-intercambio-cultural-circulacao-e-participacao-audiovisual-no-exterior/publicacao-no-dou-no-214-sexta-feira-13-de-novembro-de-2026.pdf",
+    "label": "Resultados do Edital Intercâmbio Cultural MinC nº 1/2026 - DOU Nº 214",
+    "requires_review": true,
+    "kind": "document"
+  },
+  {
     "candidate_id": "a1255efde087a1f3",
     "source_ids": [
       "mincintercambio"
@@ -1136,16 +1146,6 @@
     ],
     "url": "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-anuncia-filmes-e-festivais-selecionados-no-Edital-de-Cinema-2026/",
     "label": "BNDES anuncia filmes e festivais selecionados no Edital de Cinema 2026",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "3fd66fa13355c48c",
-    "source_ids": [
-      "bndesdiversidade"
-    ],
-    "url": "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-divulga-resultado-da-fase-eliminatoria-do-edital-Restaura-Rio-Doce-iniciativa-de-R$-61875-milhoes/",
-    "label": "Socioambiental  BNDES divulga resultado da fase eliminatória do edital Restaura Rio Doce, iniciativa de R$ 618,75 milhões  3 min",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -1410,11 +1410,11 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "66147a29908e0cfa",
+    "candidate_id": "6f4cdfdf75f4a248",
     "source_ids": [
       "pipeeducacao"
     ],
-    "url": "https://fapesp.br/18434/bolsas/tt",
+    "url": "https://fapesp.br/bolsas/tt",
     "label": "fapesp.br/bolsas/tt",
     "requires_review": true,
     "kind": "candidate_or_listing"
@@ -1736,6 +1736,26 @@
     "kind": "candidate_or_listing"
   },
   {
+    "candidate_id": "2b4f3f41d6760b38",
+    "source_ids": [
+      "epicaimegajam"
+    ],
+    "url": "https://itch.io/jam/2026-epic-ai-megajam/entries",
+    "label": "2,784 Entries",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "fbb6f61eba791e09",
+    "source_ids": [
+      "epicaimegajam"
+    ],
+    "url": "https://itch.io/jam/2026-epic-ai-megajam/feed",
+    "label": "Submission feed",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
     "candidate_id": "6426ae5e322821a4",
     "source_ids": [
       "gamedevtvfund"
@@ -1744,6 +1764,16 @@
     "label": "Support the Fund!",
     "requires_review": true,
     "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "22878f8c51c75503",
+    "source_ids": [
+      "spcine012026"
+    ],
+    "url": "https://spcine.com.br/wp-content/uploads/2026/11/01_SPCINE_Resultado_Definitivo___Spcine_Games.pdf",
+    "label": "(Link)",
+    "requires_review": true,
+    "kind": "document"
   },
   {
     "candidate_id": "67ce7a4695418510",
@@ -1784,6 +1814,16 @@
     "label": "ANEXOS",
     "requires_review": true,
     "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "1baff7c86a81add3",
+    "source_ids": [
+      "spcine012026"
+    ],
+    "url": "https://spcine.com.br/wp-content/uploads/2026/11/Classificacao_Final_Edital_02_2026_Incubadora_Games.pdf",
+    "label": "(Link)",
+    "requires_review": true,
+    "kind": "document"
   },
   {
     "candidate_id": "6a4bf4792e1e3abf",
@@ -1842,6 +1882,16 @@
     ],
     "url": "https://spcine.com.br/wp-content/uploads/2026/07/2026.07_Convocatoria-Quirino-Lab-e-Spcine.pdf",
     "label": "EDITAL",
+    "requires_review": true,
+    "kind": "document"
+  },
+  {
+    "candidate_id": "c274c703b0133b7d",
+    "source_ids": [
+      "spcine012026"
+    ],
+    "url": "https://spcine.com.br/wp-content/uploads/2026/11/SEI_168781205_Edital_02.pdf",
+    "label": "Clique para acessar o edital e os anexos.",
     "requires_review": true,
     "kind": "document"
   },
@@ -2316,36 +2366,6 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "5cac38c4249fabe9",
-    "source_ids": [
-      "spcine012026"
-    ],
-    "url": "https://spcine.com.br/wp-content/uploads/09_anexo_-_edital.02.2024_-_documentos_para_contratacao_com_a_spcine.pdf",
-    "label": "ANEXO 9",
-    "requires_review": true,
-    "kind": "document"
-  },
-  {
-    "candidate_id": "bf7e93af3d23bcf6",
-    "source_ids": [
-      "spcine012026"
-    ],
-    "url": "https://spcine.com.br/wp-content/uploads/10_anexo_-_edital.02.2024_-_declaracao_de_sede_no_municipio_de_SP.docx",
-    "label": "ANEXO 10",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "52a718b741e01dcd",
-    "source_ids": [
-      "spcine012026"
-    ],
-    "url": "https://spcine.com.br/wp-content/uploads/11_anexo_-_edital.02.2024_-_relatorio_execucao_parcial.docx",
-    "label": "ANEXO 11",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
     "candidate_id": "57229a477e40824c",
     "source_ids": [
       "sebraegames2026",
@@ -2363,6 +2383,16 @@
     ],
     "url": "https://agenciasebrae.com.br/inovacao-e-tecnologia/startups-brasileiras-lideram-inscricoes-na-competicao-internacional-929-challenge/",
     "label": "Startups brasileiras lideram inscrições na competição internacional 929 Challenge",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "414881ab00804c1c",
+    "source_ids": [
+      "sebraegames2026"
+    ],
+    "url": "https://agenciasebrae.com.br/inovacao-e-tecnologia/programa-nacional-prorroga-inscricoes-para-formacao-gratuita-de-govtechs-ate-2-de-novembro/",
+    "label": "Programa nacional prorroga inscrições para formação gratuita de GovTechs até 2 de novembro",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -2407,6 +2437,36 @@
     "kind": "candidate_or_listing"
   },
   {
+    "candidate_id": "786273c0b90b401b",
+    "source_ids": [
+      "riofilme5"
+    ],
+    "url": "https://riofilme.com.br/wp-content/uploads/2026/07/20261112_HABILITACAO-DEFINITIVA_-EDITAL-No-5-JOGOS.pdf",
+    "label": "HABILITAÇÃO DEFINITIVA PARA CONTRATAÇÃO – 13 de novembro de 2026",
+    "requires_review": true,
+    "kind": "document"
+  },
+  {
+    "candidate_id": "85f9c021980bca78",
+    "source_ids": [
+      "riofilme5"
+    ],
+    "url": "https://riofilme.com.br/wp-content/uploads/2026/07/20261111_HABILITACAO-DEFINITIVA_-EDITAL-No-5-JOGOS.pdf",
+    "label": "HABILITAÇÃO DEFINITIVA PARA CONTRATAÇÃO- 12 de novembro de 2026",
+    "requires_review": true,
+    "kind": "document"
+  },
+  {
+    "candidate_id": "e891cdeab4648433",
+    "source_ids": [
+      "riofilme5"
+    ],
+    "url": "https://riofilme.com.br/wp-content/uploads/2026/07/20261110_HABILITACAO-PRELIMINAR_-EDITAL-No-5-JOGOS.pdf",
+    "label": "HABILITAÇÃO PRELIMINAR  PARA CONTRATAÇÃO – 11 de novembro de 2026",
+    "requires_review": true,
+    "kind": "document"
+  },
+  {
     "candidate_id": "d2235e2ebab1df78",
     "source_ids": [
       "riofilme5"
@@ -2442,7 +2502,7 @@
       "riofilme5"
     ],
     "url": "https://riofilme.com.br/wp-content/uploads/2026/07/VALIDACAODEFINITVA_EDITAL5.pdf",
-    "label": "VALIDAÇÃO DAS INSCRIÇÕES – DEFINITIVA – 14 de agosto de 2026",
+    "label": "VALIDAÇÃO DEFINITIVA DAS INSCRIÇÕES – 14 de agosto de 2026",
     "requires_review": true,
     "kind": "document"
   },
@@ -2452,7 +2512,7 @@
       "riofilme5"
     ],
     "url": "https://riofilme.com.br/wp-content/uploads/2026/07/VALIDACAOPRELIMINAR_EDITAL5.pdf",
-    "label": "VALIDAÇÃO DAS INSCRIÇÕES – PRELIMINAR – 07 de agosto de 2026",
+    "label": "VALIDAÇÃO PRELIMINAR DAS INSCRIÇÕES  – 07 de agosto de 2026",
     "requires_review": true,
     "kind": "document"
   },
@@ -2837,22 +2897,12 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "6b6c20f4b5a17a7c",
+    "candidate_id": "e7522f7a09c5140e",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jams/upcoming?page=6",
-    "label": "6",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "f7b24937ba624187",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/2026-epic-ai-megajam",
-    "label": "/jam/2026-epic-ai-megajam",
+    "url": "https://itch.io/jams/upcoming?page=5",
+    "label": "5",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -2863,16 +2913,6 @@
     ],
     "url": "https://itch.io/jam/gmtk-2027",
     "label": "/jam/gmtk-2027",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "1b582b46511d6e44",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/metroidvania-month-34",
-    "label": "/jam/metroidvania-month-34",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -2907,32 +2947,12 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "b501002b50833921",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/godot-wild-jam-99",
-    "label": "/jam/godot-wild-jam-99",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
     "candidate_id": "7887b7e6caeb09bd",
     "source_ids": [
       "itchjams"
     ],
     "url": "https://itch.io/jam/pixel-forge-mega-jam",
     "label": "/jam/pixel-forge-mega-jam",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "bed9d232dcf1bca9",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/4-page-comic-jam-2027",
-    "label": "/jam/4-page-comic-jam-2027",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -2947,42 +2967,22 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "60e9fcaad45a1156",
+    "candidate_id": "054c7313e3b72573",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/yuri-comic-jam-2027",
-    "label": "/jam/yuri-comic-jam-2027",
+    "url": "https://itch.io/jam/month-of-horror-3",
+    "label": "/jam/month-of-horror-3",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "f76df6e1872c9506",
+    "candidate_id": "bed9d232dcf1bca9",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/godot-wild-jam-100",
-    "label": "/jam/godot-wild-jam-100",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "549c50b8800e947a",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/gbjam-15",
-    "label": "GBJAM 15",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "2f96e3b50cc3b8fb",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/hand-crafted-jam",
-    "label": "/jam/hand-crafted-jam",
+    "url": "https://itch.io/jam/4-page-comic-jam-2027",
+    "label": "/jam/4-page-comic-jam-2027",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -2997,12 +2997,22 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "b19cca10045cc43f",
+    "candidate_id": "f76df6e1872c9506",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/finishyourgamejam2026",
-    "label": "/jam/finishyourgamejam2026",
+    "url": "https://itch.io/jam/godot-wild-jam-100",
+    "label": "/jam/godot-wild-jam-100",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "60e9fcaad45a1156",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/yuri-comic-jam-2027",
+    "label": "/jam/yuri-comic-jam-2027",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -3017,92 +3027,12 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "054c7313e3b72573",
+    "candidate_id": "549c50b8800e947a",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/month-of-horror-3",
-    "label": "/jam/month-of-horror-3",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "60771e2ab14fa86a",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/gamedevtv-holiday-jam-2026",
-    "label": "/jam/gamedevtv-holiday-jam-2026",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "f8a7e5a7c82ab261",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/gdko-2027-round-1",
-    "label": "/jam/gdko-2027-round-1",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "d754e1fffdc84852",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/touhou-jam-17",
-    "label": "/jam/touhou-jam-17",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "faa5df14bd8496a7",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/winter-vn-jam-2026",
-    "label": "/jam/winter-vn-jam-2026",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "d3c7af56e7ebf43f",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/grassroots-game-jam-2026",
-    "label": "Grassroots Game Jam 2026",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "eddcf6d3ee455cea",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/comfy-jam-winter-2027",
-    "label": "/jam/comfy-jam-winter-2027",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "6f8529b0b978594d",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/craftpix-indie-jam-2-2026",
-    "label": "/jam/craftpix-indie-jam-2-2026",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "566477063cf1663c",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/micro-jam-069",
-    "label": "/jam/micro-jam-069",
+    "url": "https://itch.io/jam/gbjam-15",
+    "label": "GBJAM 15",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -3117,62 +3047,32 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "e98d09307031383f",
+    "candidate_id": "60771e2ab14fa86a",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/underscore-jam",
-    "label": "/jam/underscore-jam",
+    "url": "https://itch.io/jam/gamedevtv-holiday-jam-2026",
+    "label": "/jam/gamedevtv-holiday-jam-2026",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "1fa1ea8a6431b0e4",
+    "candidate_id": "faa5df14bd8496a7",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/gamedevjs-2027",
-    "label": "/jam/gamedevjs-2027",
+    "url": "https://itch.io/jam/winter-vn-jam-2026",
+    "label": "/jam/winter-vn-jam-2026",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "30cffb57f4daffc7",
+    "candidate_id": "d754e1fffdc84852",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/2026-ost-album-jam-reprise",
-    "label": "/jam/2026-ost-album-jam-reprise",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "21f8199f12ae7a25",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/poetry-jam",
-    "label": "/jam/poetry-jam",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "99213d54963ada1c",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/monochrome-jam-by-clyde",
-    "label": "/jam/monochrome-jam-by-clyde",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "151f41297b714572",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/uplifting-game-jam-cash-prizes-10",
-    "label": "/jam/uplifting-game-jam-cash-prizes-10",
+    "url": "https://itch.io/jam/touhou-jam-17",
+    "label": "/jam/touhou-jam-17",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -3187,22 +3087,152 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "c15f39bb29b19e11",
+    "candidate_id": "eddcf6d3ee455cea",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/rpg-latam-jam-2026",
-    "label": "/jam/rpg-latam-jam-2026",
+    "url": "https://itch.io/jam/comfy-jam-winter-2027",
+    "label": "/jam/comfy-jam-winter-2027",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "95d06bf2ac948e59",
+    "candidate_id": "f8a7e5a7c82ab261",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/liberen-el-parana-gamejam",
-    "label": "/jam/liberen-el-parana-gamejam",
+    "url": "https://itch.io/jam/gdko-2027-round-1",
+    "label": "/jam/gdko-2027-round-1",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "6f8529b0b978594d",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/craftpix-indie-jam-2-2026",
+    "label": "/jam/craftpix-indie-jam-2-2026",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "d3c7af56e7ebf43f",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/grassroots-game-jam-2026",
+    "label": "Grassroots Game Jam 2026",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "4bc7b9e42540d482",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/slapjam-ai-3",
+    "label": "/jam/slapjam-ai-3",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "30cffb57f4daffc7",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/2026-ost-album-jam-reprise",
+    "label": "/jam/2026-ost-album-jam-reprise",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "151f41297b714572",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/uplifting-game-jam-cash-prizes-10",
+    "label": "/jam/uplifting-game-jam-cash-prizes-10",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "fdcf63919a36ddf1",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/mini-jam-224-mythology",
+    "label": "/jam/mini-jam-224-mythology",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "e98d09307031383f",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/underscore-jam",
+    "label": "/jam/underscore-jam",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "21f8199f12ae7a25",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/poetry-jam",
+    "label": "/jam/poetry-jam",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "da89a5a611cb7bfd",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/7dfps",
+    "label": "/jam/7dfps",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "1fa1ea8a6431b0e4",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/gamedevjs-2027",
+    "label": "/jam/gamedevjs-2027",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "b148c8673d7a5bac",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/bezi-jam-15",
+    "label": "/jam/bezi-jam-15",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "0b66e7524ca5d6fe",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/micro-jam-070",
+    "label": "/jam/micro-jam-070",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "00e47053dc2daef6",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/furries",
+    "label": "Furry Game Jam #3 -  Winter Edition 2027",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -3217,12 +3247,32 @@
     "kind": "candidate_or_listing"
   },
   {
+    "candidate_id": "c15f39bb29b19e11",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/rpg-latam-jam-2026",
+    "label": "/jam/rpg-latam-jam-2026",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
     "candidate_id": "7354ae4d8ebdf4ec",
     "source_ids": [
       "itchjams"
     ],
     "url": "https://itch.io/jam/raise-2026",
     "label": "/jam/raise-2026",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "ef7e65c762b1070f",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/-pixel-deck-jam-1",
+    "label": "/jam/-pixel-deck-jam-1",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -3247,22 +3297,32 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "d49d3438ae24ca77",
+    "candidate_id": "bbde31aec89f9492",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/lovesick-vn26",
-    "label": "/jam/lovesick-vn26",
+    "url": "https://itch.io/jam/b3agz-jam-2026",
+    "label": "/jam/b3agz-jam-2026",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "ef7e65c762b1070f",
+    "candidate_id": "d4d02ac94a6b77d7",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/-pixel-deck-jam-1",
-    "label": "/jam/-pixel-deck-jam-1",
+    "url": "https://itch.io/jam/open-world-jam-2",
+    "label": "/jam/open-world-jam-2",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "b1f10199549db6ad",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/meat-on-mars",
+    "label": "/jam/meat-on-mars",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -3293,16 +3353,6 @@
     ],
     "url": "https://fapesc.sc.gov.br/edital-suplementar-fapesc-n-o-66-2025-programa-horizonte-europa-2026-2027/",
     "label": "/edital-suplementar-fapesc-n-o-66-2025-programa-horizonte-europa-2026-2027/",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "e5477f669792ef99",
-    "source_ids": [
-      "fapesc"
-    ],
-    "url": "https://fapesc.sc.gov.br/edital-de-chamada-publica-fapesc-cnpq-capes-n-o-55-2026-programa-de-apoio-a-fixacao-de-doutores-no-brasil-profix-cb/",
-    "label": "/edital-de-chamada-publica-fapesc-cnpq-capes-n-o-55-2026-programa-de-apoio-a-fixacao-de-doutores-no-brasil-profix-cb/",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
