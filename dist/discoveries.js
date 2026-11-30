@@ -1,6 +1,6 @@
 window.DISCOVERIES = {
-  "lastRun": "2026-11-23T18:38:14-03:00",
-  "since": "2026-09-24",
+  "lastRun": "2026-11-30T19:51:11-03:00",
+  "since": "2026-10-01",
   "terms": [
     "\"jogos digitais\"",
     "\"jogo digital\"",
@@ -14,18 +14,6 @@ window.DISCOVERIES = {
   ],
   "items": [
     {
-      "url": "https://pncp.gov.br/app/editais/00394494000136/2026/1363",
-      "source": "PNCP",
-      "title": "Aviso de Contratação Direta nº 212/2026",
-      "excerpt": "Vídeo Game",
-      "org": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
-      "uf": "RN",
-      "date": "2026-11-25",
-      "dateLabel": "Propostas até",
-      "term": "\"jogo eletrônico\"",
-      "requires_review": true
-    },
-    {
       "url": "https://pncp.gov.br/app/editais/09048976000109/2026/33",
       "source": "PNCP",
       "title": "Edital nº 23/2026",
@@ -35,6 +23,18 @@ window.DISCOVERIES = {
       "date": "2026-12-03",
       "dateLabel": "Propostas até",
       "term": "gamificação",
+      "requires_review": true
+    },
+    {
+      "url": "https://pncp.gov.br/app/editais/13915657000120/2026/55",
+      "source": "PNCP",
+      "title": "Edital nº 031/2026",
+      "excerpt": "[LICITANET] - Aquisição de Material de Expediente, Artigos de Armarinho, Material Permanente, Jogos Educativos, Descartáveis e Quadros Escolares,  para suprir as necessidades dos Órgãos, Departamentos e Secretarias Municipais de Abaré/BA, com previsão de fornecimento parcelado, conforme especificações e condições const",
+      "org": "MUNICIPIO DE ABARE",
+      "uf": "BA",
+      "date": "2026-12-09",
+      "dateLabel": "Propostas até",
+      "term": "\"jogos educativos\"",
       "requires_review": true
     },
     {
@@ -50,6 +50,18 @@ window.DISCOVERIES = {
       "requires_review": true
     },
     {
+      "url": "https://data.queridodiario.ok.org.br/2910602/2026-11-23/f812dc59c0ea2e5237275d438171e08a123eba47.pdf",
+      "source": "Querido Diário",
+      "title": "Diário oficial de Esplanada",
+      "excerpt": "14.133/2021. PROCESSO ADMINISTRATIVO Nº 182/2026 O MUNICÍPIO DE ESPLANADA - BAHIA através da Secretaria Municipal de Educação, torna público que realizará dispensa de licitação com julgamento MENOR PREÇO, cujo objeto é a AQUISIÇÃO DE JOGO EDUCATIVO XADREZ GIGANTE, DESTINADO À EXECUÇÃO DE PROJETOS VOLTADOS À INCLUSÃO E ",
+      "org": "Esplanada",
+      "uf": "BA",
+      "date": "2026-11-23",
+      "dateLabel": "Publicado em",
+      "term": "\"jogo educativo\"",
+      "requires_review": true
+    },
+    {
       "url": "https://data.queridodiario.ok.org.br/3304557/2026-11-11/9b3f82d4cd033f235ad3affd49c7b305068946e3.pdf",
       "source": "Querido Diário",
       "title": "Diário oficial de Rio de Janeiro",
@@ -60,91 +72,14 @@ window.DISCOVERIES = {
       "dateLabel": "Publicado em",
       "term": "\"jogos eletrônicos\"",
       "requires_review": true
-    },
-    {
-      "url": "https://data.queridodiario.ok.org.br/3118601/2026-11-10/febddec928f124af5a69b9d464204d0d3bf36d72.pdf",
-      "source": "Querido Diário",
-      "title": "Diário oficial de Contagem",
-      "excerpt": "Pontuação Vai concorrer à cota? Status Valor 71º 592354 Gabriel Marcos De Souza Almeida Gabriel Marcos 90 Pessoa Negra Ampla concorrência R$ 4.500,00 72º 587195 Guilherme Henrique Vieira Premiação De Agentes Cultural Guilherme Cri- ador De Jogos Digitais 90 Pessoa Negra Ampla concorrência R$ 4.500,00 Contagem, 10 de no",
-      "org": "Contagem",
-      "uf": "MG",
-      "date": "2026-11-10",
-      "dateLabel": "Publicado em",
-      "term": "\"jogos digitais\"",
-      "requires_review": true
-    },
-    {
-      "url": "https://data.queridodiario.ok.org.br/3509502/2026-10-29/7ca4b3794d2123257fed5eeb96880e5f4f3ec4ad.pdf",
-      "source": "Querido Diário",
-      "title": "Diário oficial de Campinas",
-      "excerpt": "00128883-22 Interessada: Secretaria Municipal de Gestão e Desenvolvimento de Pessoas Assunto: EP Nº 1652/2026 - Contratação de instituição de notória especialização em prevenção e gestão das dependências digitais, uso problemático de tecnolo- gias, jogos eletrônicos e apostas online. Diante dos elementos constantes no ",
-      "org": "Campinas",
-      "uf": "SP",
-      "date": "2026-10-29",
-      "dateLabel": "Publicado em",
-      "term": "\"jogos eletrônicos\"",
-      "requires_review": true
-    },
-    {
-      "url": "https://data.queridodiario.ok.org.br/3118601/2026-10-16/68424aee04106b0db6b224cee5c31b4ad328af6c.pdf",
-      "source": "Querido Diário",
-      "title": "Diário oficial de Contagem",
-      "excerpt": "Pontuação Vai concorrer à cota? Status Valor 71º 592354 Gabriel Marcos De Souza Almeida Gabriel Marcos 90 Pessoa Negra Ampla concorrência R$ 4.500,00 72º 587195 Guilherme Henrique Vieira Premiação De Agentes Cultural Guilherme Criador De Jogos Digitais 90 Pessoa Negra Ampla concorrência R$ 4.500,00 Contagem, 16 de outu",
-      "org": "Contagem",
-      "uf": "MG",
-      "date": "2026-10-16",
-      "dateLabel": "Publicado em",
-      "term": "\"jogos digitais\"",
-      "requires_review": true
-    },
-    {
-      "url": "https://data.queridodiario.ok.org.br/4106902/2026-10-05/8858413ccddb2d47c565b0237b56749802673461.pdf",
-      "source": "Querido Diário",
-      "title": "Diário oficial de Curitiba",
-      "excerpt": "02/10/2026 a 01/10/2028 Data de assinatura: 02/10/2026 FUNDAÇÃO CULTURAL DE CURITIBA e SOPHIA ASSUNÇÃO ZOLA DOS SANTOS Termo de Contratação nº 003/2026 Objeto: Disciplinar mútua cooperação entre as partes para realização de Oficinas de Criação de Jogos Digitais no Estúdio Riachuelo Processo Administrativo: 01-244110/20",
-      "org": "Curitiba",
-      "uf": "PR",
-      "date": "2026-10-05",
-      "dateLabel": "Publicado em",
-      "term": "\"jogos digitais\"",
-      "requires_review": true
-    },
-    {
-      "url": "https://data.queridodiario.ok.org.br/3304557/2026-09-30/2bb5a2232b20c5cfe76808039c1429100c01c933.pdf",
-      "source": "Querido Diário",
-      "title": "Diário oficial de Rio de Janeiro",
-      "excerpt": "atribuições, torna pública a classificação definitiva das propostas inscritas no PRO- GRAMA DE FOMENTO AO AUDIOVISUAL CARIOCA 2026, EDITAL Nº 5 - DESENVOLVIMENTO, PRODUÇÃO E DISTRIBUIÇÃO DE JOGOS ELETRÔ- NICOS. LINHA DE AÇÃO: I - PRODUÇÃO DE JOGO ELETRÔNICO Nº Projeto Nome PONTUAÇÃO PRELIMINAR AP Pessoa Negra Indígena ",
-      "org": "Rio de Janeiro",
-      "uf": "RJ",
-      "date": "2026-09-30",
-      "dateLabel": "Publicado em",
-      "term": "\"jogo eletrônico\"",
-      "requires_review": true
-    },
-    {
-      "url": "https://data.queridodiario.ok.org.br/4114005/2026-09-29/0ae8257a81fe6b4a40675162f753b84b165487ac.pdf",
-      "source": "Querido Diário",
-      "title": "Diário oficial de Mamborê",
-      "excerpt": "Licitação 317/2026, de 29/09/2026 AVISO DE LICITAÇÃO PREGÃO ELETRÔNICO N° 101/2026 AVISO DE LICITAÇÃO PROCESSO ADMINISTRATIVO Nº 249/2026 PREGÃO ELETRÔNICO N° 101/2026 CONTRATANTE: Município de Mamborê/Pr OBJETO: AQUISIÇÃO DE JOGOS EDUCATIVOS DESTINADO À SECRETARIA MUNICIPAL DE EDUCAÇÃO DE MAMBORÊ PARA EQUIPE MULTIPROF",
-      "org": "Mamborê",
-      "uf": "PR",
-      "date": "2026-09-29",
-      "dateLabel": "Publicado em",
-      "term": "\"jogos educativos\"",
-      "requires_review": true
-    },
-    {
-      "url": "https://data.queridodiario.ok.org.br/3522505/2026-09-25/ba58e9b2952d6b9ae01c02f6b059ae5e26bad3da.pdf",
-      "source": "Querido Diário",
-      "title": "Diário oficial de Itapevi",
-      "excerpt": "Conselho Municipal de Política Cultural – CMPC, e tem por finalidade alterar e detalhar exclusivamente as disposições relativas à Categoria Games, adequando o objeto da categoria para que o recurso seja destinado ao desenvolvimento efetivo de jogo digital, e não à realização de oficina, curso ou atividade de formação. ",
-      "org": "Itapevi",
-      "uf": "SP",
-      "date": "2026-09-25",
-      "dateLabel": "Publicado em",
-      "term": "\"jogo digital\"",
-      "requires_review": true
     }
   ],
-  "errors": []
+  "errors": [
+    "PNCP \"jogo educativo\": Remote end closed connection without response",
+    "Querido Diário \"jogos digitais\": HTTP Error 503: Service Unavailable",
+    "Querido Diário \"jogo digital\": HTTP Error 503: Service Unavailable",
+    "Querido Diário \"jogos educativos\": HTTP Error 503: Service Unavailable",
+    "Querido Diário \"serious game\": HTTP Error 503: Service Unavailable",
+    "Querido Diário \"jogos sérios\": HTTP Error 503: Service Unavailable"
+  ]
 };
