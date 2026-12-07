@@ -252,7 +252,7 @@ window.APPLICATIONS = {
       "poc"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "opencorp": {
     "category": "watch",
@@ -316,7 +316,7 @@ window.APPLICATIONS = {
       "poc"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "arcade": {
     "category": "closed",
@@ -382,7 +382,7 @@ window.APPLICATIONS = {
     ]
   },
   "bndes": {
-    "category": "current",
+    "category": "closed",
     "short": "BNDES Garagem — Criação 2026",
     "host": "BNDES / Quintessa",
     "eligibility": "Pessoa física no módulo de Criação; representante maior de idade ou emancipado e residente no Brasil.",
@@ -420,8 +420,8 @@ window.APPLICATIONS = {
       "Impacto social",
       "Empreendedorismo"
     ],
-    "ready": "Inscrições abertas",
-    "tone": "green",
+    "ready": "Prazo encerrado",
+    "tone": "gray",
     "profileFit": "possible",
     "cnpj": "not_required",
     "profileNote": "É a primeira opção a avaliar sem CNPJ. Um jogo sério precisa demonstrar impacto e modelo de negócio, além de diversão.",
@@ -446,7 +446,7 @@ window.APPLICATIONS = {
       "aceleracao"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "explorer": {
     "category": "current",
@@ -510,7 +510,7 @@ window.APPLICATIONS = {
       "formacao"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "indiefund": {
     "category": "current",
@@ -575,7 +575,7 @@ window.APPLICATIONS = {
       "receita"
     ],
     "collectionStatus": "unchanged",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "xboxdap": {
     "category": "current",
@@ -640,7 +640,7 @@ window.APPLICATIONS = {
       "financiamento"
     ],
     "collectionStatus": "unchanged",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "wings": {
     "category": "current",
@@ -705,7 +705,7 @@ window.APPLICATIONS = {
       "receita"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "gamevestor": {
     "category": "current",
@@ -770,7 +770,7 @@ window.APPLICATIONS = {
       "receita"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "bhtec": {
     "category": "closed",
@@ -836,7 +836,7 @@ window.APPLICATIONS = {
       "aceleracao"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "centelhamg": {
     "category": "watch",
@@ -903,7 +903,7 @@ window.APPLICATIONS = {
       "subvencao"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "centelhago": {
     "category": "watch",
@@ -970,7 +970,7 @@ window.APPLICATIONS = {
       "subvencao"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "marica": {
     "category": "watch",
@@ -1037,7 +1037,7 @@ window.APPLICATIONS = {
       "fomento"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "globalvoices": {
     "category": "closed",
@@ -1102,7 +1102,7 @@ window.APPLICATIONS = {
       "premio"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "mincintercambio": {
     "category": "closed",
@@ -1166,11 +1166,11 @@ window.APPLICATIONS = {
     "modality": [
       "auxilio"
     ],
-    "collectionStatus": "error",
-    "lastFetched": "2026-11-16T16:45:59-03:00"
+    "collectionStatus": "ok",
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "cepedi": {
-    "category": "current",
+    "category": "closed",
     "short": "CEPEDI 02/2026 — Residência em Games",
     "host": "CEPEDI",
     "eligibility": "Pessoas a partir de 16 anos, residentes na Bahia ou em Sergipe.",
@@ -1208,8 +1208,8 @@ window.APPLICATIONS = {
       "BA",
       "SE"
     ],
-    "ready": "Chamada ou canal atual",
-    "tone": "amber",
+    "ready": "Prazo encerrado",
+    "tone": "gray",
     "profileFit": "conditional",
     "cnpj": "not_required",
     "profileNote": "",
@@ -1296,7 +1296,7 @@ window.APPLICATIONS = {
       "estrutura"
     ],
     "collectionStatus": "unchanged",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "centecintercambio": {
     "category": "watch",
@@ -1361,7 +1361,7 @@ window.APPLICATIONS = {
       "auxilio"
     ],
     "collectionStatus": "unchanged",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "bndesdiversidade": {
     "category": "watch",
@@ -1421,7 +1421,7 @@ window.APPLICATIONS = {
       "matchfunding"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "rioinvest": {
     "category": "watch",
@@ -1483,7 +1483,7 @@ window.APPLICATIONS = {
       "investimento"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "federalgames": {
     "category": "watch",
@@ -1543,8 +1543,8 @@ window.APPLICATIONS = {
       "fomento",
       "incentivo"
     ],
-    "collectionStatus": "error",
-    "lastFetched": "2026-11-16T16:45:59-03:00"
+    "collectionStatus": "ok",
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "proacgames": {
     "category": "closed",
@@ -1611,7 +1611,7 @@ window.APPLICATIONS = {
       "fomento"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "pnabrn": {
     "category": "closed",
@@ -1674,7 +1674,7 @@ window.APPLICATIONS = {
       "fomento"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "cegames": {
     "category": "closed",
@@ -1797,8 +1797,8 @@ window.APPLICATIONS = {
     "modality": [
       "fomento"
     ],
-    "collectionStatus": "unchanged",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "collectionStatus": "ok",
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "petrobrascultural": {
     "category": "closed",
@@ -1859,7 +1859,7 @@ window.APPLICATIONS = {
       "patrocinio"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "enelindividual": {
     "category": "current",
@@ -2056,10 +2056,10 @@ window.APPLICATIONS = {
       "pdi"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "inova6": {
-    "category": "current",
+    "category": "closed",
     "short": "Inova Startups — 6ª edição",
     "host": "Bossa Invest / Sebrae e parceiros",
     "eligibility": "Startup já registrada no CNPJ; equipe de ao menos duas pessoas.",
@@ -2095,8 +2095,8 @@ window.APPLICATIONS = {
       "Gamificação",
       "Empreendedorismo"
     ],
-    "ready": "Chamada ou canal atual",
-    "tone": "amber",
+    "ready": "Prazo encerrado",
+    "tone": "gray",
     "profileFit": "conditional",
     "cnpj": "required",
     "profileNote": "Exige CNPJ já na candidatura.",
@@ -2120,7 +2120,7 @@ window.APPLICATIONS = {
       "conversivel"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "pipeeducacao": {
     "category": "closed",
@@ -2191,7 +2191,7 @@ window.APPLICATIONS = {
       "pdi"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "nestleconnect": {
     "category": "watch",
@@ -2251,7 +2251,7 @@ window.APPLICATIONS = {
       "parceria"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "heinekengreen": {
     "category": "closed",
@@ -2313,7 +2313,7 @@ window.APPLICATIONS = {
       "poc"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "cybersec2026": {
     "category": "closed",
@@ -2376,7 +2376,7 @@ window.APPLICATIONS = {
       "royalties"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "bigfestival2027": {
     "category": "current",
@@ -2440,7 +2440,7 @@ window.APPLICATIONS = {
       "vitrine"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "cobstartups2": {
     "category": "current",
@@ -2504,7 +2504,7 @@ window.APPLICATIONS = {
       "premio"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "epicaimegajam": {
     "category": "closed",
@@ -2568,7 +2568,7 @@ window.APPLICATIONS = {
       "premio"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "outersloth": {
     "category": "current",
@@ -2634,7 +2634,7 @@ window.APPLICATIONS = {
       "receita"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "kowloonkepler": {
     "category": "current",
@@ -2700,7 +2700,7 @@ window.APPLICATIONS = {
       "financiamento"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "googleplaylatam": {
     "category": "watch",
@@ -2761,7 +2761,7 @@ window.APPLICATIONS = {
       "bolsa"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "epicmegagrants": {
     "category": "watch",
@@ -2884,7 +2884,7 @@ window.APPLICATIONS = {
       "bolsa"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "gamedevtvfund": {
     "category": "watch",
@@ -2945,7 +2945,7 @@ window.APPLICATIONS = {
       "patrocinio"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "galacompetition": {
     "category": "watch",
@@ -3006,7 +3006,7 @@ window.APPLICATIONS = {
       "vitrine"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "brasiltapragame": {
     "category": "closed",
@@ -3196,7 +3196,7 @@ window.APPLICATIONS = {
       "fomento"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "sampagames5": {
     "category": "closed",
@@ -3259,7 +3259,7 @@ window.APPLICATIONS = {
     "modality": [
       "aceleracao"
     ],
-    "collectionStatus": "ok",
+    "collectionStatus": "error",
     "lastFetched": "2026-11-30T19:49:16-03:00"
   },
   "sebraegames2026": {
@@ -3321,7 +3321,7 @@ window.APPLICATIONS = {
       "vitrine"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "facdf2026": {
     "category": "closed",
@@ -3448,7 +3448,7 @@ window.APPLICATIONS = {
       "aceleracao"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   },
   "igf2027": {
     "category": "closed",
@@ -3509,6 +3509,6 @@ window.APPLICATIONS = {
       "vitrine"
     ],
     "collectionStatus": "ok",
-    "lastFetched": "2026-11-30T19:49:16-03:00"
+    "lastFetched": "2026-12-07T20:08:39-03:00"
   }
 };

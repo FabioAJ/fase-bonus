@@ -310,22 +310,32 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "2e233ed2510002ec",
+    "candidate_id": "06b998d2327f444a",
     "source_ids": [
       "bhtec"
     ],
-    "url": "https://bhtec.org.br/2024/03/12/living-labs-bh-tec-cria-oportunidades-ao-receber-conteineres-para-mais-ciencia-e-inovacao/",
-    "label": "Living Labs: BH-TEC cria oportunidades ao receber contêineres para mais ciência e inovação",
+    "url": "https://bhtec.org.br/2025/04/07/conexoes-o-primeiro-programa-de-pos-aceleracao-de-minas-chega-a-2a-edicao-com-bh-tec-e-sebrae-minas/",
+    "label": "/2025/04/07/conexoes-o-primeiro-programa-de-pos-aceleracao-de-minas-chega-a-2a-edicao-com-bh-tec-e-sebrae-minas/",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "b80ece87ab7dad9c",
+    "candidate_id": "35d768e79f810b88",
     "source_ids": [
       "bhtec"
     ],
-    "url": "https://bhtec.org.br/2024/09/04/transicao-energetica-reforca-vanguarda-brasileira-e-oportunidades-revolucao-na-propria-economia/",
-    "label": "Transição energética reforça vanguarda brasileira e oportunidades: ‘Revolução na própria economia’",
+    "url": "https://bhtec.org.br/2022/08/31/amamentacao-o-alimento-da-vida-seus-poderes-e-desafios/",
+    "label": "Amamentação: o alimento da vida, seus poderes e desafios",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "e6452bdf89f83f2e",
+    "source_ids": [
+      "bhtec"
+    ],
+    "url": "https://bhtec.org.br/2026/06/02/matchday-transforma-encontros-em-oportunidades-de-inovacao-em-saude-e-energia-atingiu-muito-o-objetivo/",
+    "label": "MatchDay transforma encontros em oportunidades de inovação em saúde e energia: ‘Atingiu muito o objetivo’",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -1000,6 +1010,46 @@
     "kind": "document"
   },
   {
+    "candidate_id": "ca75987ff60e6ac1",
+    "source_ids": [
+      "mincintercambio"
+    ],
+    "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-em-andamento/edital-de-intercambio-cultural-circulacao-e-participacao-audiovisual-no-exterior/resultado-da-analise-dos-recursos-da-3a-reuniao-de-enquadramento-e-qualificacao-edital-intercambio-cultural-minc-no-1-2026-dou-no-222",
+    "label": "Resultado da Análise dos Recursos da 3ª Reunião de Enquadramento e Qualificação -  Edital Intercâmbio Cultural MinC nº 1/2026 - DOU Nº 222",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "bfddc211cbfd7338",
+    "source_ids": [
+      "mincintercambio"
+    ],
+    "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-em-andamento/edital-de-intercambio-cultural-circulacao-e-participacao-audiovisual-no-exterior/resultado-da-analise-dos-recursos-da-3a-reuniao-de-enquadramento-e-qualificacao-2013-edital-de-intercambio-cultural-minc-no-1-2026",
+    "label": "Resultado da Análise dos Recursos da 3ª Reunião de Enquadramento e Qualificação – Edital de Intercâmbio Cultural MinC nº 1/2026",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "a702a401751bb304",
+    "source_ids": [
+      "mincintercambio"
+    ],
+    "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-em-andamento/edital-de-intercambio-cultural-circulacao-e-participacao-audiovisual-no-exterior/Resultado_Final_3_Reuniao_Atualizadoepublicado07.12.pdf",
+    "label": "Resultado Final da 3ª Reunião de Enquadramento e Qualificação e demais atualizações",
+    "requires_review": true,
+    "kind": "document"
+  },
+  {
+    "candidate_id": "385416651a47cc11",
+    "source_ids": [
+      "mincintercambio"
+    ],
+    "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-em-andamento/edital-de-intercambio-cultural-circulacao-e-participacao-audiovisual-no-exterior/EditalIntercmbioCultural_Resultadofinal3reunio_PublicaoDOU.pdf",
+    "label": "Publicação no Diário Oficial da União de 7 de dezembro de 2026",
+    "requires_review": true,
+    "kind": "document"
+  },
+  {
     "candidate_id": "a1255efde087a1f3",
     "source_ids": [
       "mincintercambio"
@@ -1110,12 +1160,12 @@
     "kind": "document"
   },
   {
-    "candidate_id": "0d158cfc0b9c42b6",
+    "candidate_id": "f26012c6d87a85e1",
     "source_ids": [
       "bndesdiversidade"
     ],
-    "url": "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-premia-cinco-estudos-que-propoem-solucoes-para-os-desafios-do-setor-ferroviario-de-cargas/",
-    "label": "Infraestrutura  BNDES premia cinco estudos que propõem soluções para os desafios do setor ferroviário de cargas  4 min",
+    "url": "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-e-MME-lancam-edital-de-R$-100-mi-para-climatizacao-e-eficiencia-energetica-de-escolas-publicas-da-Bacia-do-Rio-Doce/",
+    "label": "Socioambiental  BNDES e MME lançam edital de R$ 100 mi para climatização e eficiência energética de escolas públicas da Bacia do Rio Doce  5 min",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -1672,28 +1722,6 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "f9136451a9987bbb",
-    "source_ids": [
-      "epicaimegajam",
-      "itchjams"
-    ],
-    "url": "https://itch.io/games/on-sale",
-    "label": "Games",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "af749f80420c6b49",
-    "source_ids": [
-      "epicaimegajam",
-      "itchjams"
-    ],
-    "url": "https://itch.io/physical-games/on-sale",
-    "label": "Tabletop",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
     "candidate_id": "1aeb275c54828426",
     "source_ids": [
       "epicaimegajam",
@@ -1743,7 +1771,7 @@
       "epicaimegajam"
     ],
     "url": "https://itch.io/jam/2026-epic-ai-megajam/entries",
-    "label": "2,778 Entries",
+    "label": "2,775 Entries",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -1846,16 +1874,6 @@
     "label": "EDITAL",
     "requires_review": true,
     "kind": "document"
-  },
-  {
-    "candidate_id": "619cd7eeacef384a",
-    "source_ids": [
-      "spcine012026"
-    ],
-    "url": "https://spcine.com.br/wp-content/uploads/2026/07/Anexos-Edital-02_2026_SPCINE-Incubadora-de-Games-2026.zip",
-    "label": "ANEXOS",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
   },
   {
     "candidate_id": "bea0bd2339e001cb",
@@ -2356,6 +2374,16 @@
     "label": "ANEXO 8",
     "requires_review": true,
     "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "5cac38c4249fabe9",
+    "source_ids": [
+      "spcine012026"
+    ],
+    "url": "https://spcine.com.br/wp-content/uploads/09_anexo_-_edital.02.2024_-_documentos_para_contratacao_com_a_spcine.pdf",
+    "label": "ANEXO 9",
+    "requires_review": true,
+    "kind": "document"
   },
   {
     "candidate_id": "414881ab00804c1c",
@@ -2898,16 +2926,6 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "d38cd93603b4d4f2",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/the-mfg-gamblers-jam",
-    "label": "/jam/the-mfg-gamblers-jam",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
     "candidate_id": "4d7f740386e03230",
     "source_ids": [
       "itchjams"
@@ -2938,52 +2956,12 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "6dec9210d9c0cf43",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/3x3x3-jam",
-    "label": "/jam/3x3x3-jam",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "0064ac5a74b12ca5",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/procjam",
-    "label": "/jam/procjam",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
     "candidate_id": "f76df6e1872c9506",
     "source_ids": [
       "itchjams"
     ],
     "url": "https://itch.io/jam/godot-wild-jam-100",
     "label": "/jam/godot-wild-jam-100",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "c8bc0091ecce72a6",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/the-eye-jam3",
-    "label": "/jam/the-eye-jam3",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "60771e2ab14fa86a",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/gamedevtv-holiday-jam-2026",
-    "label": "/jam/gamedevtv-holiday-jam-2026",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -2998,16 +2976,6 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "faa5df14bd8496a7",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/winter-vn-jam-2026",
-    "label": "/jam/winter-vn-jam-2026",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
     "candidate_id": "60e9fcaad45a1156",
     "source_ids": [
       "itchjams"
@@ -3018,12 +2986,12 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "da89a5a611cb7bfd",
+    "candidate_id": "d74e885128fdbe5a",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/7dfps",
-    "label": "/jam/7dfps",
+    "url": "https://itch.io/jam/ai-jam-6",
+    "label": "/jam/ai-jam-6",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -3048,122 +3016,12 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "49fdc2b02dcec5b7",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/public-domain-illustration-jam",
-    "label": "/jam/public-domain-illustration-jam",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "151f41297b714572",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/uplifting-game-jam-cash-prizes-10",
-    "label": "/jam/uplifting-game-jam-cash-prizes-10",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "6f8529b0b978594d",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/craftpix-indie-jam-2-2026",
-    "label": "/jam/craftpix-indie-jam-2-2026",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
     "candidate_id": "f8a7e5a7c82ab261",
     "source_ids": [
       "itchjams"
     ],
     "url": "https://itch.io/jam/gdko-2027-round-1",
     "label": "/jam/gdko-2027-round-1",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "79d426c20d646592",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/secret-santa-2026",
-    "label": "/jam/secret-santa-2026",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "d74e885128fdbe5a",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/ai-jam-6",
-    "label": "/jam/ai-jam-6",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "ef7e65c762b1070f",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/-pixel-deck-jam-1",
-    "label": "/jam/-pixel-deck-jam-1",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "d3c7af56e7ebf43f",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/grassroots-game-jam-2026",
-    "label": "Grassroots Game Jam 2026",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "21f8199f12ae7a25",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/poetry-jam",
-    "label": "/jam/poetry-jam",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "4b550cd8b1bb4e93",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/slow-and-steady-vn-game-jam-1-sprint",
-    "label": "/jam/slow-and-steady-vn-game-jam-1-sprint",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "b1f10199549db6ad",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/meat-on-mars",
-    "label": "/jam/meat-on-mars",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "e039e650b8c6abda",
-    "source_ids": [
-      "itchjams"
-    ],
-    "url": "https://itch.io/jam/entry-lvl-jam-ii",
-    "label": "/jam/entry-lvl-jam-ii",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -3178,6 +3036,16 @@
     "kind": "candidate_or_listing"
   },
   {
+    "candidate_id": "0ecabc1c1fc5da0d",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/quebles-jam-2027",
+    "label": "/jam/quebles-jam-2027",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
     "candidate_id": "962e648b1bf281fd",
     "source_ids": [
       "itchjams"
@@ -3188,32 +3056,52 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "314e3b653b9f0b0b",
+    "candidate_id": "d3c7af56e7ebf43f",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/glam-jam-iii",
-    "label": "/jam/glam-jam-iii",
+    "url": "https://itch.io/jam/grassroots-game-jam-2026",
+    "label": "/jam/grassroots-game-jam-2026",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "00e47053dc2daef6",
+    "candidate_id": "b1f10199549db6ad",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/furries",
-    "label": "Furry Game Jam #3 -  Winter Edition 2027",
+    "url": "https://itch.io/jam/meat-on-mars",
+    "label": "/jam/meat-on-mars",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "c15f39bb29b19e11",
+    "candidate_id": "56ebea5e3f57cd37",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/rpg-latam-jam-2026",
-    "label": "/jam/rpg-latam-jam-2026",
+    "url": "https://itch.io/jam/micro-jam-071",
+    "label": "/jam/micro-jam-071",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "768423948fc2504f",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/the-brainless-merry-music-jam",
+    "label": "/jam/the-brainless-merry-music-jam",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "af72ad55ae57a187",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
+    "label": "/jam/tripo-game-jam-chapter-zero",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -3228,6 +3116,96 @@
     "kind": "candidate_or_listing"
   },
   {
+    "candidate_id": "e3b29376d5392a61",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/mini-jame-gam-62",
+    "label": "/jam/mini-jame-gam-62",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "de9b6f83af9adae7",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/wmj2026",
+    "label": "Winter MelonJam 2026 ❄️🍈",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "314e3b653b9f0b0b",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/glam-jam-iii",
+    "label": "/jam/glam-jam-iii",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "f0d38fdda758bd83",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/month-of-horror-4",
+    "label": "/jam/month-of-horror-4",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "00e47053dc2daef6",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/furries",
+    "label": "Furry Game Jam #3 -  Winter Edition 2027",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "bbde31aec89f9492",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/b3agz-jam-2026",
+    "label": "/jam/b3agz-jam-2026",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "a913cdab5e6df09b",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/improve-my-game-jam-48",
+    "label": "/jam/improve-my-game-jam-48",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "bf164180cb998b9c",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/kolide-jam-2026",
+    "label": "/jam/kolide-jam-2026",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "806255fb61a3c1f3",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/toy-box-jam-2026",
+    "label": "TOY BOX JAM 2026",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
     "candidate_id": "1fa1ea8a6431b0e4",
     "source_ids": [
       "itchjams"
@@ -3238,12 +3216,12 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "af15b3d38daa1be3",
+    "candidate_id": "d66539ad2223454b",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/all-tools-allowed-4",
-    "label": "/jam/all-tools-allowed-4",
+    "url": "https://itch.io/jam/tiny-scream-jam",
+    "label": "/jam/tiny-scream-jam",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -3258,42 +3236,112 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "7354ae4d8ebdf4ec",
+    "candidate_id": "03784ee9d0f2d2fb",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/raise-2026",
-    "label": "/jam/raise-2026",
+    "url": "https://itch.io/jam/slapjam-ai-4",
+    "label": "/jam/slapjam-ai-4",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "3aeb88699c256b4e",
+    "candidate_id": "3ff26d21fbf84a2d",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/1-bit-jam-16",
-    "label": "/jam/1-bit-jam-16",
+    "url": "https://itch.io/jam/meaningful-games-jam-2026-2-mini-edition",
+    "label": "/jam/meaningful-games-jam-2026-2-mini-edition",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "e30cf85ac00ae030",
+    "candidate_id": "e64745e270467a88",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/mini-jam-225-trains",
-    "label": "/jam/mini-jam-225-trains",
+    "url": "https://itch.io/jam/2027-annual-jam",
+    "label": "/jam/2027-annual-jam",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "56ebea5e3f57cd37",
+    "candidate_id": "f143a1c427e9dd1f",
     "source_ids": [
       "itchjams"
     ],
-    "url": "https://itch.io/jam/micro-jam-071",
-    "label": "/jam/micro-jam-071",
+    "url": "https://itch.io/jam/mandarine-game-jam",
+    "label": "/jam/mandarine-game-jam",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "a2fc9d57acb450ce",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/unremarkable-game-jam-3",
+    "label": "/jam/unremarkable-game-jam-3",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "2b53bc701e1c87e2",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/toxic-otome-jam",
+    "label": "/jam/toxic-otome-jam",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "f31574a5ff09e00b",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/vibegame-ai-game-jam-1",
+    "label": "/jam/vibegame-ai-game-jam-1",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "5e3e5d524eea714c",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/shoujosei-jam-2027",
+    "label": "/jam/shoujosei-jam-2027",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "4749a0b4d81e86cb",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/bob-game-jam-2026",
+    "label": "/jam/bob-game-jam-2026",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "84eb8bca7306311e",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/pirate",
+    "label": "/jam/pirate",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "f95c3d66f5926534",
+    "source_ids": [
+      "itchjams"
+    ],
+    "url": "https://itch.io/jam/z4597annualgamejam2026",
+    "label": "🎮⚡ Z4597 ANNUAL GAME JAM 2027⚡🎮",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -3348,12 +3396,22 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "544c0aa577ad2476",
+    "candidate_id": "5a4b1e91d01128c2",
     "source_ids": [
       "fapesc"
     ],
-    "url": "https://fapesc.sc.gov.br/super-pitch-day-do-programa-nascer-ocorre-neste-sabado-dia-28/",
-    "label": "Super Pitch Day do Programa Nascer ocorre neste sábado, dia 28",
+    "url": "https://fapesc.sc.gov.br/programa-do-governo-de-santa-catarina-forma-mais-de-90-criancas-e-adolescentes-na-area-de-games/",
+    "label": "Programa do Governo de Santa Catarina forma mais de 90 crianças e adolescentes na área de games",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "aa4c1138ce8719da",
+    "source_ids": [
+      "fapesc"
+    ],
+    "url": "https://fapesc.sc.gov.br/premio-stemmer-homenageia-destaques-da-inovacao-em-2026/",
+    "label": "Prêmio Stemmer homenageia destaques da inovação em 2026",
     "requires_review": true,
     "kind": "candidate_or_listing"
   }

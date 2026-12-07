@@ -4,15 +4,15 @@
       "id": "explorer",
       "name": "Santander X Explorer",
       "url": "https://builder.explorerbyx.org/pt",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "ff60b5eb936a4295a7761ddd50c2482d2e738a23aa5dc913a52762b7d0874e0e",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "860df1cc0ecb7e510bc20be0e55d4d637a85e0e5cb9d91ef11eac32665b81949",
       "documents": [
         {
           "url": "https://builder.explorerbyx.org/pt",
           "final_url": "https://builder.explorerbyx.org/pt",
-          "hash": "dd7378c19ecb59cb6643e1c8054a3494984f80d9091a47adf5fb33697692327d",
+          "hash": "ff3657cf9444652d0e0758c2d81b0c598955eae46c037889dc1b3ab29ea8b385",
           "title": "PRINCIPAL - Explorer - Página de destino — Santander X Explorer",
           "kind": "html",
           "dates": [],
@@ -27,9 +27,9 @@
       "id": "xboxdap",
       "name": "ID@Xbox / DAP",
       "url": "https://developer.microsoft.com/en-us/games/articles/2025/12/office_hours_recap_jameslewis_121825/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "unchanged",
-      "last_success": "2026-11-30T19:49:16-03:00",
+      "last_success": "2026-12-07T20:08:39-03:00",
       "content_hash": "b74c2581ef939b104b12f40531050c1092b8dd970eb6540a4912a4aca6fa8e93",
       "documents": [
         {
@@ -159,15 +159,15 @@
       "id": "bndes",
       "name": "BNDES Garagem",
       "url": "https://garagem.bndes.gov.br/inscreva-se/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "e26f15994c4e264bbbfdd29c0286f49cefbd3f4c526111749a8f6e0738f02cf3",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "60396b37cf7b8a027b5441882a11063a954de05f905e6800100785fb8fad7e28",
       "documents": [
         {
           "url": "https://garagem.bndes.gov.br/inscreva-se/",
           "final_url": "https://garagem.bndes.gov.br/inscreva-se/",
-          "hash": "bad8559703411f7d0a2e78a837ff6b0f93ac3e8e201bb2d904ff0d332715aa25",
+          "hash": "e872bed95dd8f37da3a9a3598ebb22ff89cf8f48c25e0916c9eee3ee3cfbbe0e",
           "title": "Inscreva-se no BNDES Garagem – BNDES Garagem",
           "kind": "html",
           "dates": [
@@ -489,15 +489,15 @@
       "id": "wings",
       "name": "WINGS",
       "url": "https://www.wingsfund.me/faqs",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "e0c76669167af1b0066a9253460488cf03bfc42146653a490612173cc8233a9f",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "f91bc07c9c01e0aa19d0163e9f9ce1a255007893a297ff25df11aba7f812b9d1",
       "documents": [
         {
           "url": "https://www.wingsfund.me/faqs",
           "final_url": "https://www.wingsfund.me/faqs",
-          "hash": "ffb75bce1b009d79105368d2d2a7c3354d9e495bf283093f3b0a9608cdaf897a",
+          "hash": "bb5c76b3d619e53c6f930cdb26394529a3e62a39532c87e87d4d756db7a62227",
           "title": "WINGS | FAQs — Wings",
           "kind": "html",
           "dates": [],
@@ -512,9 +512,9 @@
       "id": "indiefund",
       "name": "Indie Fund",
       "url": "https://indie-fund.com/apply",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "unchanged",
-      "last_success": "2026-11-30T19:49:16-03:00",
+      "last_success": "2026-12-07T20:08:39-03:00",
       "content_hash": "1ed3bcb84cb4fee729c92041593123637d79e112a1a15dff271645db70a8c3de",
       "documents": [
         {
@@ -542,15 +542,15 @@
       "id": "gamevestor",
       "name": "Gamevestor",
       "url": "https://www.gamevestor.co/en/submit-project",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "da3f43a8bfec7efc3c323b8ee41e393addf70540eaf9efdefbe325f62dc9323d",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "0b6b601dba3b2c35a4a1c8255097d9508938487f80e83cff451c087ee12828bd",
       "documents": [
         {
           "url": "https://www.gamevestor.co/en/submit-project",
           "final_url": "https://www.gamevestor.co/en/submit-project",
-          "hash": "4cd5505be5cb4a77f2ac71cd3980339ad77cf4d37eeb1bf1f7c80ac15f795e5a",
+          "hash": "91c3d7590c7190f83a23beb74f5a3f2252f14c265ea3422165596e8331c757cc",
           "title": "Developer Form | Gamevestor",
           "kind": "html",
           "dates": [],
@@ -565,15 +565,15 @@
       "id": "centelhago",
       "name": "Centelha GO / FAPEG",
       "url": "https://programacentelha.com.br/go/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "f6385562da8ab4800319daed375d3d9abd3a1a31c151d5834bf8b1308bf6db38",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "a51cf1faa6651227c01fa7d4e96d5ff3bb4ac98717e9f8387096d98b6c1539c1",
       "documents": [
         {
           "url": "https://programacentelha.com.br/go/",
           "final_url": "https://programacentelha.com.br/go/",
-          "hash": "2ee4ce8e5886a39219c71240f51bffa54e24f16da42b1d854c30383d79996ca7",
+          "hash": "f81f401394fe14ce79dcee36ee4ab5da074e7241b8e461ad87d660450f9bdf0d",
           "title": "GO – Programa Centelha",
           "kind": "html",
           "dates": [
@@ -657,15 +657,15 @@
       "id": "centelhamg",
       "name": "Centelha MG / FAPEMIG",
       "url": "https://prd.site.fapemig.br/oportunidades/chamadas-e-editais/programa-centelha-3-programa-nacional-de-apoio-a-geracao-de-empreendimentos-inovadores",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "1142ba73239f3e9239f2064dcf2f6af1965605c05c4959a93f184be78ae239b4",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "a75ef49d0e93c4a7f7e3a0d74aa198e91fac80a1c64cd88ae734d4cc65d89c02",
       "documents": [
         {
           "url": "https://prd.site.fapemig.br/oportunidades/chamadas-e-editais/programa-centelha-3-programa-nacional-de-apoio-a-geracao-de-empreendimentos-inovadores",
           "final_url": "https://prd.site.fapemig.br/oportunidades/chamadas-e-editais/programa-centelha-3-programa-nacional-de-apoio-a-geracao-de-empreendimentos-inovadores",
-          "hash": "ff36004752b4873275cda6392800d521fe291a897e999fb880b42277dfdfbae1",
+          "hash": "d6ec73b100928f947317fa073a756d93cc89043903a48a63b5bae85fe38dce7f",
           "title": "Programa Centelha 3 - Programa Nacional de Apoio à Geração de Empreendimentos Inovadores",
           "kind": "html",
           "dates": [
@@ -1087,15 +1087,15 @@
       "id": "marica",
       "name": "Maricá / MARÉ",
       "url": "https://www.marica.rj.gov.br/noticia/marica-apresenta-edital-de-incentivo-a-criacao-de-prototipos-de-jogos-eletronicos/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "5a0f3bd76a5402e1c2d93c2d5523027bfbb0c8eb3b473476d21e2794fa0d970a",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "dfbac26fb54fc374a379f55d01e7595dc6f2c6ccd05742404b1ba6bd9ac4ea12",
       "documents": [
         {
           "url": "https://www.marica.rj.gov.br/noticia/marica-apresenta-edital-de-incentivo-a-criacao-de-prototipos-de-jogos-eletronicos/",
           "final_url": "https://www.marica.rj.gov.br/noticia/marica-apresenta-edital-de-incentivo-a-criacao-de-prototipos-de-jogos-eletronicos/",
-          "hash": "7137a71d95993e23c0aa18a99bf05652412b3fa7cd827ff1f0760d458390d79f",
+          "hash": "c9513dcd1f5541dfac40335dc0ee1ecb7159a3fa7c130a7bff517a7851490404",
           "title": "Maricá apresenta edital de incentivo à criação de protótipos de jogos eletrônicos - Prefeitura de Maricá",
           "kind": "html",
           "dates": [],
@@ -1110,15 +1110,15 @@
       "id": "bhtec",
       "name": "BH-TEC Conexões",
       "url": "https://bhtec.org.br/2026/10/27/conexoes-abre-inscricoes-para-startups-que-buscam-ganhar-escala-e-conquistar-mercados-confira-edital/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "e345b137dcb10c137b6939b7d5d689f7aa60f8c3ba4dca05738f6f7017fd082d",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "01e0e1868bc3ea991e78e10ad1f616daad2c48623cf2e23f26eb5cae3ce17f1f",
       "documents": [
         {
           "url": "https://bhtec.org.br/2026/10/27/conexoes-abre-inscricoes-para-startups-que-buscam-ganhar-escala-e-conquistar-mercados-confira-edital/",
           "final_url": "https://bhtec.org.br/2026/10/27/conexoes-abre-inscricoes-para-startups-que-buscam-ganhar-escala-e-conquistar-mercados-confira-edital/",
-          "hash": "a445a3351215253ab4336ec3cb86437eaaee8c15921ec14afd9cfb3b715d1105",
+          "hash": "2dd30fe66af2162bc71ad526664c130a618bd8a31ace7bf9838a06566fea7cc7",
           "title": "Conexões 2026 abre inscrições para pós-aceleração em Minas",
           "kind": "html",
           "dates": [
@@ -1184,14 +1184,20 @@
           "kind": "candidate_or_listing"
         },
         {
-          "url": "https://bhtec.org.br/2024/03/12/living-labs-bh-tec-cria-oportunidades-ao-receber-conteineres-para-mais-ciencia-e-inovacao/",
-          "label": "Living Labs: BH-TEC cria oportunidades ao receber contêineres para mais ciência e inovação",
+          "url": "https://bhtec.org.br/2025/04/07/conexoes-o-primeiro-programa-de-pos-aceleracao-de-minas-chega-a-2a-edicao-com-bh-tec-e-sebrae-minas/",
+          "label": "/2025/04/07/conexoes-o-primeiro-programa-de-pos-aceleracao-de-minas-chega-a-2a-edicao-com-bh-tec-e-sebrae-minas/",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
         {
-          "url": "https://bhtec.org.br/2024/09/04/transicao-energetica-reforca-vanguarda-brasileira-e-oportunidades-revolucao-na-propria-economia/",
-          "label": "Transição energética reforça vanguarda brasileira e oportunidades: ‘Revolução na própria economia’",
+          "url": "https://bhtec.org.br/2022/08/31/amamentacao-o-alimento-da-vida-seus-poderes-e-desafios/",
+          "label": "Amamentação: o alimento da vida, seus poderes e desafios",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://bhtec.org.br/2026/06/02/matchday-transforma-encontros-em-oportunidades-de-inovacao-em-saude-e-energia-atingiu-muito-o-objetivo/",
+          "label": "MatchDay transforma encontros em oportunidades de inovação em saúde e energia: ‘Atingiu muito o objetivo’",
           "requires_review": true,
           "kind": "candidate_or_listing"
         }
@@ -1202,15 +1208,15 @@
       "id": "aevo",
       "name": "AEVO Connect",
       "url": "https://aevo.com.br/connect/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "4cc4f1ef627fb247a23bc3454e7b9979bc26692c07740f7e2452f516925d58c7",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "58106ee5b8b2ffbe1ea47d0322c4fa66221281561960289d2805ae1270dcdc5e",
       "documents": [
         {
           "url": "https://aevo.com.br/connect/",
           "final_url": "https://aevo.com.br/connect/",
-          "hash": "3e05f851afe205334029963388930c5698c209089a865f26cc8a2d28fe1495a5",
+          "hash": "ab41d978bd769470da4ea9f8e3b537b43eee3ccc66c7d899a2c837bf0d800587",
           "title": "AEVO Connect",
           "kind": "html",
           "dates": [],
@@ -1238,15 +1244,15 @@
       "id": "jornada",
       "name": "Sebrae · Conexões Corporativas",
       "url": "https://sementenegocios.com.br/sebraeinovacaoaberta/solucoes/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "476efaed482bec293e49c9dc3bb98a47316be3079678cb6dd15df1bbf9941197",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "5191f51325debd84cb85a3dab04c86e6377ed74a4b598edc07322542265d0c9d",
       "documents": [
         {
           "url": "https://sementenegocios.com.br/sebraeinovacaoaberta/solucoes/",
           "final_url": "https://sementenegocios.com.br/sebraeinovacaoaberta/solucoes/",
-          "hash": "ba429904e14ea42f250c51460be545e7af07643e0dba11a09a791aa8b9ad189f",
+          "hash": "45881f33cb27ecc9270be42ccda0d2e0dbd883ad0b181f957a42128138c2c665",
           "title": "Jornada de inovação aberta Sebrae - Uma jornada para grandes e pequenas empresas atuarem de forma conjunta na busca por melhores resultados.",
           "kind": "html",
           "dates": [
@@ -1374,15 +1380,15 @@
       "id": "opencorp",
       "name": "Sebrae · Open Corp",
       "url": "https://sebraemulti.com.br/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "7d8d377816839cab9c002dc21a4ed4f09f9bfa438584467f00db82e496d860e1",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "17be1a9a6187411224785742be4d2192585ef4daabd0275aec3f6b35fe16f1d1",
       "documents": [
         {
           "url": "https://sebraemulti.com.br/",
           "final_url": "https://sebraemulti.com.br/",
-          "hash": "e1924c00821813352140fe471ed45229568344415c766f16c92dbcbc66efe275",
+          "hash": "d9fbb454172626576a22d8d08909256d7237b9c07f8f49fcdaebe527e2648754",
           "title": "Sebrae Open Corp – Programa de Inovação Aberta Multiparceiros Sebrae Open Corp – Programa de Inovação Aberta Multiparceiros",
           "kind": "html",
           "dates": [],
@@ -1459,9 +1465,9 @@
       "id": "open100",
       "name": "100 Open Startups",
       "url": "https://www.openstartups.net/br-pt/challenges/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "unchanged",
-      "last_success": "2026-11-30T19:49:16-03:00",
+      "last_success": "2026-12-07T20:08:39-03:00",
       "content_hash": "1e6c2c65d672f398ab4c60229a88b95c7e4579b40258675b4680aba43759dec4",
       "documents": [
         {
@@ -1603,7 +1609,7 @@
       "id": "enap",
       "name": "Enap · Desafios",
       "url": "https://desafios.enap.gov.br/index.php/pt/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "error",
       "error": "HTTP Error 404: Not Found"
     },
@@ -1611,7 +1617,7 @@
       "id": "een",
       "name": "Enterprise Europe Network",
       "url": "https://een.ec.europa.eu/partnering-opportunities",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "error",
       "error": "robots.txt indisponível ou acesso recusado",
       "last_success": "2026-11-23T18:36:24-03:00",
@@ -1634,15 +1640,15 @@
       "id": "petrobras",
       "name": "Petrobras · Conexões para Inovação",
       "url": "https://petrobras.com.br/inovacao-e-tecnologia/inovacao-aberta",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "76e37f5ceeee921ced0779fd7de87debfacbb4e8bfeffc01afdd4fdb756470c6",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "b26c188dff0e8eb8c276ed688bde6525d879ea741ae2d5ca77fcc46e9b247d2d",
       "documents": [
         {
           "url": "https://petrobras.com.br/inovacao-e-tecnologia/inovacao-aberta",
           "final_url": "https://petrobras.com.br/inovacao-e-tecnologia/inovacao-aberta",
-          "hash": "ca4e99a06741e49837df9a300fd976c3aa33588e6369603bd6f9e7ab54a55e73",
+          "hash": "01cc240338a358383963c3404448460154f34614f90cc15a6754a718e8d8f1c0",
           "title": "Inovação aberta: criamos Conexões para Inovação | Petrobras logo-petro",
           "kind": "html",
           "dates": [],
@@ -1664,15 +1670,15 @@
       "id": "secultgo",
       "name": "Secult Goiás",
       "url": "https://goias.gov.br/cultura/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "d215a6cac49c0e0bbcf505e650d6b4f005118ebde81c785c51ae03a4020f7f93",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "c42226d0715c9519fe07a4fcba39457eada6621211de0d3af69dc19bb932f415",
       "documents": [
         {
           "url": "https://goias.gov.br/cultura/",
           "final_url": "https://goias.gov.br/cultura/",
-          "hash": "029e62ab242ddd725a62d22286dfd3abd71817cdccfb11e4a401b9b38af73567",
+          "hash": "b87fabecf5809b965888ae011aac1fa23a3d7137f37304ee9b3edaf3a6890bcc",
           "title": "Secretaria de Estado da Cultura",
           "kind": "html",
           "dates": [],
@@ -1706,8 +1712,8 @@
       "id": "secultmg",
       "name": "Secult Minas Gerais",
       "url": "https://www.secult.mg.gov.br/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
-      "status": "ok",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
+      "status": "error",
       "last_success": "2026-11-30T19:49:16-03:00",
       "content_hash": "d7090020fc6a2f230086e81db486a27a9c2c9d6e1d978847ff2929e66cef1004",
       "documents": [
@@ -1772,15 +1778,15 @@
           "kind": "candidate_or_listing"
         }
       ],
-      "error": null
+      "error": "The read operation timed out"
     },
     "senai": {
       "id": "senai",
       "name": "SENAI · Aliança Educacional",
       "url": "https://www.portaldaindustria.com.br/canais/plataforma-inovacao-para-industria/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
-      "status": "ok",
-      "error": null,
+      "last_attempt": "2026-12-07T20:08:39-03:00",
+      "status": "error",
+      "error": "The read operation timed out",
       "last_success": "2026-11-30T19:49:16-03:00",
       "content_hash": "ea22f67d2393f97ff5154128eb2355a8335b987ef793edea5caf0eb54b46c96e",
       "documents": [
@@ -1862,15 +1868,15 @@
       "id": "mincintercambio",
       "name": "Ministério da Cultura",
       "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-em-andamento/edital-de-intercambio-cultural-circulacao-e-participacao-audiovisual-no-exterior",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
-      "status": "error",
-      "last_success": "2026-11-16T16:45:59-03:00",
-      "content_hash": "6601fb439edeb1f0a7358a906ec6bb4644e5d90355102ff501bc664d688f25b0",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
+      "status": "ok",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "99811ac3dc1967c727c7a70214317bbbf5187ab84f0c0724fa1193261a235894",
       "documents": [
         {
           "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-em-andamento/edital-de-intercambio-cultural-circulacao-e-participacao-audiovisual-no-exterior",
           "final_url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-em-andamento/edital-de-intercambio-cultural-circulacao-e-participacao-audiovisual-no-exterior",
-          "hash": "8241e9f2426229c8907fd1f8a8a57c052e7d00cf38a868afe0463c05f6564580",
+          "hash": "f1c45dbb6bc3ff817bf26a794faccaca875e645b11de58ef2961460ebe7c969d",
           "title": "Edital de Intercâmbio Cultural - Circulação e Participação Audiovisual no Exterior — Ministério da Cultura",
           "kind": "html",
           "dates": [
@@ -1879,15 +1885,15 @@
               "possible_roles": [
                 "nao_identificado"
               ],
-              "context": "er Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência\nPublicado em 09/06/2026 15h14 Atualizado em 13/11/2026 16h51\nEdital de Intercâmbio Cultural Minc nº 1, de 8 de Junho de 2026\nEdital de Intercâmbio Cultural Minc nº",
+              "context": "er Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência\nPublicado em 09/06/2026 15h14 Atualizado em 07/12/2026 09h58\nEdital de Intercâmbio Cultural Minc nº 1, de 8 de Junho de 2026\nEdital de Intercâmbio Cultural Minc nº",
               "requires_review": true
             },
             {
-              "date": "2026-11-13",
+              "date": "2026-12-07",
               "possible_roles": [
                 "nao_identificado"
               ],
-              "context": "partilhe por WhatsApp link para Copiar para área de transferência\nPublicado em 09/06/2026 15h14 Atualizado em 13/11/2026 16h51\nEdital de Intercâmbio Cultural Minc nº 1, de 8 de Junho de 2026\nEdital de Intercâmbio Cultural Minc nº 1, de 8 de Junho de 2026 - DOU",
+              "context": "partilhe por WhatsApp link para Copiar para área de transferência\nPublicado em 09/06/2026 15h14 Atualizado em 07/12/2026 09h58\nEdital de Intercâmbio Cultural Minc nº 1, de 8 de Junho de 2026\nEdital de Intercâmbio Cultural Minc nº 1, de 8 de Junho de 2026 - DOU",
               "requires_review": true
             },
             {
@@ -2092,6 +2098,30 @@
           "kind": "document"
         },
         {
+          "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-em-andamento/edital-de-intercambio-cultural-circulacao-e-participacao-audiovisual-no-exterior/resultado-da-analise-dos-recursos-da-3a-reuniao-de-enquadramento-e-qualificacao-edital-intercambio-cultural-minc-no-1-2026-dou-no-222",
+          "label": "Resultado da Análise dos Recursos da 3ª Reunião de Enquadramento e Qualificação -  Edital Intercâmbio Cultural MinC nº 1/2026 - DOU Nº 222",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-em-andamento/edital-de-intercambio-cultural-circulacao-e-participacao-audiovisual-no-exterior/resultado-da-analise-dos-recursos-da-3a-reuniao-de-enquadramento-e-qualificacao-2013-edital-de-intercambio-cultural-minc-no-1-2026",
+          "label": "Resultado da Análise dos Recursos da 3ª Reunião de Enquadramento e Qualificação – Edital de Intercâmbio Cultural MinC nº 1/2026",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-em-andamento/edital-de-intercambio-cultural-circulacao-e-participacao-audiovisual-no-exterior/Resultado_Final_3_Reuniao_Atualizadoepublicado07.12.pdf",
+          "label": "Resultado Final da 3ª Reunião de Enquadramento e Qualificação e demais atualizações",
+          "requires_review": true,
+          "kind": "document"
+        },
+        {
+          "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-em-andamento/edital-de-intercambio-cultural-circulacao-e-participacao-audiovisual-no-exterior/EditalIntercmbioCultural_Resultadofinal3reunio_PublicaoDOU.pdf",
+          "label": "Publicação no Diário Oficial da União de 7 de dezembro de 2026",
+          "requires_review": true,
+          "kind": "document"
+        },
+        {
           "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-em-andamento/edital-de-intercambio-cultural-circulacao-e-participacao-audiovisual-no-exterior/anexo-i-documentacao",
           "label": "ANEXO I – DOCUMENTAÇÃO",
           "requires_review": true,
@@ -2140,13 +2170,13 @@
           "kind": "candidate_or_listing"
         }
       ],
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "error": null
     },
     "cepedi": {
       "id": "cepedi",
       "name": "CEPEDI",
       "url": "https://www.residenciagames.cepedi.org.br/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "error",
       "error": "Página sem conteúdo suficiente; pode exigir JavaScript ou revisão manual"
     },
@@ -2154,15 +2184,15 @@
       "id": "globalvoices",
       "name": "Games for Change",
       "url": "https://www.gamesforchange.org/professional_service/26-global-voices-challenge/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "e287ae49d76e0bbfbee690274a2f854425b45275d0db7a9a9f9feb1a065a64da",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "9ec081ed4bc4686aec5cc5813761e08a04b650ec278bdf1e6303c52e310d9495",
       "documents": [
         {
           "url": "https://www.gamesforchange.org/professional_service/26-global-voices-challenge/",
           "final_url": "https://www.gamesforchange.org/professional_service/26-global-voices-challenge/",
-          "hash": "290391a0c998342691274a0e02f0972614672d6e5a86650cebf4628ccb249632",
+          "hash": "63207410a8047d1b3447e538008c5f727a161da98efab5ba078dd6c05043bc0a",
           "title": "Global Voices Challenge - Games for Change",
           "kind": "html",
           "dates": [],
@@ -2200,9 +2230,9 @@
       "id": "bghresidencia",
       "name": "Brasília Game Hub / Instituto Conecta Brasil",
       "url": "https://brasiliagamehub.org/chamada-publica-1-2025/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "unchanged",
-      "last_success": "2026-11-30T19:49:16-03:00",
+      "last_success": "2026-12-07T20:08:39-03:00",
       "content_hash": "735e4a61eea273ee5ef03b5329d6f19a8dbe9667d3f36581bdb48d8284e28a36",
       "documents": [
         {
@@ -2251,15 +2281,15 @@
       "id": "bndesdiversidade",
       "name": "BNDES / Instituto Benfeitoria / Sitawi",
       "url": "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-aprova-fundo-de-mais-de-R%24-20-milhoes-para-apoiar-mais-de-500-projetos-culturais-em-todo-o-pais",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "41c3b5863bb9a1a9474149cb86de86612884d287ee26876932c73e9a35151e4c",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "02b0560678100980172c9cc5090e262758f07e90d5cbff50b19dd06594772f8f",
       "documents": [
         {
           "url": "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-aprova-fundo-de-mais-de-R%24-20-milhoes-para-apoiar-mais-de-500-projetos-culturais-em-todo-o-pais",
           "final_url": "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-aprova-fundo-de-mais-de-R%24-20-milhoes-para-apoiar-mais-de-500-projetos-culturais-em-todo-o-pais",
-          "hash": "728799f3ece88d42115af5293debc24dd9c637eeedf8c19789ee5b2c3ee1e58d",
+          "hash": "d2fe65646f2b9886d0eeecd3fddf1c63fa23206a7d397fa1589961347b7608cf",
           "title": "BNDES aprova fundo de mais de R$ 20 milhões para apoiar mais de 500 projetos culturais em todo o país\n        \n            Página Inicial | Agência BNDES de Notícias",
           "kind": "html",
           "dates": [
@@ -2286,8 +2316,8 @@
       ],
       "candidates": [
         {
-          "url": "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-premia-cinco-estudos-que-propoem-solucoes-para-os-desafios-do-setor-ferroviario-de-cargas/",
-          "label": "Infraestrutura  BNDES premia cinco estudos que propõem soluções para os desafios do setor ferroviário de cargas  4 min",
+          "url": "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-e-MME-lancam-edital-de-R$-100-mi-para-climatizacao-e-eficiencia-energetica-de-escolas-publicas-da-Bacia-do-Rio-Doce/",
+          "label": "Socioambiental  BNDES e MME lançam edital de R$ 100 mi para climatização e eficiência energética de escolas públicas da Bacia do Rio Doce  5 min",
           "requires_review": true,
           "kind": "candidate_or_listing"
         }
@@ -2298,15 +2328,15 @@
       "id": "federalgames",
       "name": "MinC / MCTI / Finep",
       "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/presidente-lula-regulamenta-marco-legal-dos-jogos-eletronicos-e-anuncia-medidas-de-apoio-ao-setor/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
-      "status": "error",
-      "last_success": "2026-11-16T16:45:59-03:00",
-      "content_hash": "5709b9b4505312b1437a10710efddc051c96c5cc1fce3bca4f756e21980a4d01",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
+      "status": "ok",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "0aa87622fe274eab830a581dcf7129ea246620afe8a1a6ed80f45c1f40a8e50d",
       "documents": [
         {
           "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/presidente-lula-regulamenta-marco-legal-dos-jogos-eletronicos-e-anuncia-medidas-de-apoio-ao-setor/",
           "final_url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/presidente-lula-regulamenta-marco-legal-dos-jogos-eletronicos-e-anuncia-medidas-de-apoio-ao-setor/",
-          "hash": "edd3240d83fedf3471127bc48f9e163034aa592b436f927b0a80faa8ad14c0d5",
+          "hash": "77cb2b2a27943bf7ccb9660ebc6c303a688c0e4948ca9e047eb4d1fd62c28c1c",
           "title": "Presidente Lula regulamenta Marco Legal dos Jogos Eletrônicos e anuncia medidas de apoio ao setor — Ministério da Cultura",
           "kind": "html",
           "dates": [
@@ -2339,21 +2369,21 @@
           "kind": "candidate_or_listing"
         }
       ],
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "error": null
     },
     "proacgames": {
       "id": "proacgames",
       "name": "Secretaria da Cultura de São Paulo",
       "url": "https://www.cultura.sp.gov.br/sec_cultura/Arquivo_de_Editais/Editais_Fomento_Cultsp/Fomento_CultSP_2026/desenvolvimento_ou_finalizacao_e_publicacao_de_jogos_eletronicos_2026/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "fc34d754f5efbc0bc4212c5e865e5374451ba9a665d21311b7cca063dc07d146",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "8fe79e251f5c26183ed1056f75ecaf4139c1ab5701f1baca03fa070ee4215d5c",
       "documents": [
         {
           "url": "https://www.cultura.sp.gov.br/sec_cultura/Arquivo_de_Editais/Editais_Fomento_Cultsp/Fomento_CultSP_2026/desenvolvimento_ou_finalizacao_e_publicacao_de_jogos_eletronicos_2026/",
           "final_url": "https://www.cultura.sp.gov.br/sec_cultura/Arquivo_de_Editais/Editais_Fomento_Cultsp/Fomento_CultSP_2026/desenvolvimento_ou_finalizacao_e_publicacao_de_jogos_eletronicos_2026/",
-          "hash": "38fe21d9c6f20f247c3be580098f8e70322da28b7f4fd4f1ff4a7569152fe14a",
+          "hash": "197fdf614884f35421ff9dadb4e70b3b4a888c575388532f0b9c062ac8457f82",
           "title": "",
           "kind": "html",
           "dates": [],
@@ -2368,15 +2398,15 @@
       "id": "rioinvest",
       "name": "RioFilme / The Powell Group",
       "url": "https://riofilme.com.br/noticias/riofilme-e-the-powell-group-firmam-parceria-para-ampliar-investimentos-e-internacionalizacao-de-jogos-cariocas/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "ec7eaed77b812698d958c6893c2c59204a1b56c46ec771b7a90441a8682c626a",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "f67e15e331eb94929ffbcfe566c683ee14fbe5deb1aead6f79c1f40cd255f5e8",
       "documents": [
         {
           "url": "https://riofilme.com.br/noticias/riofilme-e-the-powell-group-firmam-parceria-para-ampliar-investimentos-e-internacionalizacao-de-jogos-cariocas/",
           "final_url": "https://riofilme.com.br/noticias/riofilme-e-the-powell-group-firmam-parceria-para-ampliar-investimentos-e-internacionalizacao-de-jogos-cariocas/",
-          "hash": "b9932179e0715967e92910dd83599bed0160643cb7a2139ca42a4895a6a80c3c",
+          "hash": "5224bcdd177fedb75a45eaf019c7cd35104d1ef02e2ea86ab901bab445a58881",
           "title": "RioFilme e The Powell Group firmam parceria para ampliar investimentos e internacionalização de jogos cariocas - RioFilme",
           "kind": "html",
           "dates": [
@@ -2400,9 +2430,9 @@
       "id": "centecintercambio",
       "name": "Instituto CENTEC / Secult Ceará",
       "url": "https://www.centec.org.br/wp-content/uploads/2026/03/Edital_Credenciamento_n_002_2026-HUB-DE-JOGOS-INTERCAMBIO.pdf",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "unchanged",
-      "last_success": "2026-11-30T19:49:16-03:00",
+      "last_success": "2026-12-07T20:08:39-03:00",
       "content_hash": "544e52b830c26fcfb8698fb7b7b381aff551337fe498e1dd07678db81fa680d3",
       "documents": [
         {
@@ -2587,15 +2617,15 @@
       "id": "pnabrn",
       "name": "Secretaria de Estado da Cultura do RN",
       "url": "https://maiscultura.rn.gov.br/editais/editais/114/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "1e1ea1ff73035444be8d3d2f5a8e5d0bb23f65cb7ac1753e34e8c0297218d1f1",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "d3693c31244c5eb92292905ee61c50d38b7fc0835d60446c9599f50dfedb0788",
       "documents": [
         {
           "url": "https://maiscultura.rn.gov.br/editais/editais/114/",
           "final_url": "https://maiscultura.rn.gov.br/editais/editais/114/",
-          "hash": "9c7bd1321aed3bbd220cb5978c557ebbb574e171878dec9e5816eff7bda605c2",
+          "hash": "3cb315f4b2aecdf369f5b21fcc5bbaba0512c938a925de15bde8075adf6b1357",
           "title": "Mais Cultura RN",
           "kind": "html",
           "dates": [],
@@ -2665,7 +2695,7 @@
       "id": "cegames",
       "name": "Secult Ceará",
       "url": "https://mapacultural.secult.ce.gov.br/oportunidade/8132",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "error",
       "last_success": "2026-11-05T18:04:01-03:00",
       "content_hash": "3e9627325d758667e60e2ddec16921cb2d64fa917e93448f26fe530b8dd94e70",
@@ -2760,15 +2790,15 @@
       "id": "gamepnabba",
       "name": "Secult Bahia / FUNCEB",
       "url": "https://www.bahiapnab.com.br/game-pnab-2",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
-      "status": "unchanged",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "cd49a726eb425e82b5182be6dd775d6a001f57776a007361ad7b9ab683baae3f",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
+      "status": "ok",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "497fd07a6164bb7f05f738f27892e8962ff0f48b29d06e77e92dc654784e8a72",
       "documents": [
         {
           "url": "https://www.bahiapnab.com.br/game-pnab-2",
           "final_url": "https://www.bahiapnab.com.br/game-pnab-2",
-          "hash": "62fc25ed55cf70aac05bdf506a0b2f3f07bcdf71e0537de82f6c1206bd382e02",
+          "hash": "56627f2e1967e4898d22179602f625a9bdd1ac9aec7af97754b1cfa1a387d5bf",
           "title": "EDITAL GAME PNAB | PNAB Bahia",
           "kind": "html",
           "dates": [
@@ -3070,15 +3100,15 @@
       "id": "petrobrascultural",
       "name": "Petrobras",
       "url": "https://petrobras.com.br/pt/cultural/selecoes-publicas-culturais",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "46114aaca683b720af3759120503607cb656ffb8121c245babb986147338ddce",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "a2acef1ecd8d8763e9970265a4e4d783aca84186453d390227ae6ed805f5f0a8",
       "documents": [
         {
           "url": "https://petrobras.com.br/pt/cultural/selecoes-publicas-culturais",
           "final_url": "https://petrobras.com.br/pt/cultural/selecoes-publicas-culturais",
-          "hash": "724b1dfa18f27f7e434dc2e5bdd5c1eb4a11e8e4357023ac97e7955b225d27a8",
+          "hash": "2bab0a31bea531372d1aff4f82d03c339fbb7a275f542f343ea68a6f8cb9ae08",
           "title": "Seleções Públicas Culturais | Petrobras logo-petro",
           "kind": "html",
           "dates": [
@@ -3175,7 +3205,7 @@
       "id": "petrobrasradar4",
       "name": "Petrobras / Conexões para Inovação",
       "url": "https://conexoes-inovacao.petrobras.com.br/s/desafio/a6zU40000000Lm1IAE/radar-de-solu%C3%A7%C3%B5es-ciclo-4-quarto-trimestre-2026?language=pt_BR",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "error",
       "last_success": "2026-11-05T20:04:52-03:00",
       "content_hash": "22d8d72e1bc76e1a1b842f2b1d886f1c0204786632c8900ccdb79ead32553663",
@@ -3198,7 +3228,7 @@
       "id": "enelindividual",
       "name": "Enel Open Innovability",
       "url": "https://openinnovability.enel.com/pt/desafios/individual-innovator",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "error",
       "error": "Página com template não renderizado; requer JavaScript e revisão em navegador"
     },
@@ -3206,15 +3236,15 @@
       "id": "pipeeducacao",
       "name": "FAPESP",
       "url": "https://fapesp.br/18434/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-tecnologias-educacionais-fase-1",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "1af472ac770a617f84d2395a0e4a05f31ec6ce5b4ca8ff1db4f730fd84ba7cd2",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "cb7756feb8a7613eb46b2fd94cfa0a29f6a5dca88f54404938f81ed1580b350a",
       "documents": [
         {
           "url": "https://fapesp.br/18434/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-tecnologias-educacionais-fase-1",
           "final_url": "https://fapesp.br/18434/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-tecnologias-educacionais-fase-1",
-          "hash": "8f849073c7676c93cffccedd64c64632f3e8282ad6d57d39b630156ef7674d48",
+          "hash": "d2928666d5b46d8a4e194c1d5110f74fb9c59e7145e66dafb6c2f136d8e6dc60",
           "title": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica Tecnologias Educacionais – Fase 1 Ferramentas de Acessibilidade Aumentar o Texto Diminuir o Texto Escala de Cinza Alto Contraste Contraste Negativo Links Sublinhados Reiniciar",
           "kind": "html",
           "dates": [
@@ -3323,15 +3353,15 @@
       "id": "fiemg2026",
       "name": "SESI / SENAI / FIEMG",
       "url": "https://www.fiemg.com.br/editalsesisenai/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "af6873b210c71eeab11c84afd7458819e4dfb1eb96c86ff4d6b6ba7b333df87e",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "31b1d462822afc236971d5ac38759857a37e076000ed468256834d36a2e45162",
       "documents": [
         {
           "url": "https://www.fiemg.com.br/editalsesisenai/",
           "final_url": "https://www.fiemg.com.br/editalsesisenai/",
-          "hash": "438e75554eb130b7c7b07cbf3698680101897f2aeefacbb77c947be85c519092",
+          "hash": "61ada77b4def011b185dd7026e699d8bb5068b3336e122fae641e77d2cd41d34",
           "title": "EDITAL SESI SENAI - FIEMG",
           "kind": "html",
           "dates": [],
@@ -3584,15 +3614,15 @@
       "id": "inova6",
       "name": "Bossa Invest / Sebrae e parceiros",
       "url": "https://inovastartups.com.br/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "9cb54ecc8310b271d806312fcb841e8fb2840e55a03adc0642e000af0236c4d8",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "c73cbe5412dce0dba857061d5fe08812649333f0fa827be85ac47f3178b840b5",
       "documents": [
         {
           "url": "https://inovastartups.com.br/",
           "final_url": "https://inovastartups.com.br/",
-          "hash": "ca0ba8f4e9a32792af1b1341c63122d0b75e817c61a1d3a27943c4bfae7bdd7d",
+          "hash": "72e1437d316e7353d88d69f9be6aa2a8dbf026f354a960a54bca72901df93836",
           "title": "Inova Startups — Investimento e aceleração para startups",
           "kind": "html",
           "dates": [],
@@ -3663,7 +3693,7 @@
       "id": "nestleconnect",
       "name": "Nestlé / AEVO Connect",
       "url": "https://nestle.aevoinnovate.net/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "error",
       "last_success": "2026-11-05T20:04:52-03:00",
       "content_hash": "b01b61a28e3cb7f8c39fdf364930e340ab4fd2a36bb947c4b977f9a4a6f561a0",
@@ -3686,15 +3716,15 @@
       "id": "heinekengreen",
       "name": "Heineken / Quintessa",
       "url": "https://cms2.heineken.com/br/pt/campanhas/green-your-city-lab/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "58bc3554920c9e97ef53563ea0f5cfa62856d015f50f3c4d32ceb47f9f185320",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "a9235675450c4965b0a8db132413e28548e2ea6e18c0ed9556c2d8aabd362092",
       "documents": [
         {
           "url": "https://cms2.heineken.com/br/pt/campanhas/green-your-city-lab/",
           "final_url": "https://cms2.heineken.com/br/pt/campanhas/green-your-city-lab",
-          "hash": "68c0cd00ba4e27aa36364a1aeacd1409f2e70217d492fc2b0e564220b373994b",
+          "hash": "fbcecfee3913a1f10d26a8060907873d8d78c08d8ebc359f76a837d2101704ad",
           "title": "",
           "kind": "html",
           "dates": [],
@@ -3712,15 +3742,15 @@
       "id": "cybersec2026",
       "name": "CyberSec Games",
       "url": "https://cybersecgames.com/pages/2026-cybersec-game-challenge",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "d70636c8ec8045e2fb4c14cb7b70fcf3e2f3ffad95592ad4d4723fb25b00e6ab",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "bf0950d7b52fc43da74786381a2fd8f9a4aa4f62e9adb21d6313de39fdf6926c",
       "documents": [
         {
           "url": "https://cybersecgames.com/pages/2026-cybersec-game-challenge",
           "final_url": "https://cybersecgames.com/pages/2026-cybersec-game-challenge",
-          "hash": "c0680f958a0ce4d9b14c419d7aecb28a832a823b2c747a66b9586a075de0e9f6",
+          "hash": "c5813950725795cde7a9c00ab018080d1be1ab2a75082a9adbf2bd8d735a0e3d",
           "title": "2026 CyberSec Game Challenge – CyberSec Games American Express Apple Pay Bancontact Bizum Diners Club Discover Google Pay iDEAL Wero Maestro Mastercard PayPal Satispay Shop Pay Union Pay Visa",
           "kind": "html",
           "dates": [],
@@ -3766,15 +3796,15 @@
       "id": "cobstartups2",
       "name": "Comitê Olímpico do Brasil / Arena Hub",
       "url": "https://desafiocobdestartups.com.br",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "c15a2ceefa16706370527ed638c5d5f7efd7fd7fa6dba524ca5b16ed9aeaff9d",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "2549744f9e6803995d2deb83c950bf0d7ba4d610aa72ee6d7e16e425b04abaef",
       "documents": [
         {
           "url": "https://desafiocobdestartups.com.br",
           "final_url": "https://desafiocobdestartups.com.br",
-          "hash": "0027c9a228588f5d8634325aa2b1eaf45195ae233ff780e6f9fbdef1b6dffbb9",
+          "hash": "bbbe330f7a5bcca7e7e25cfe5e1c4a553e6c17df74d5c3173f3a57373f30f0e0",
           "title": "desafiocobdestartups.com.br desafiocobdestartups.com.br",
           "kind": "html",
           "dates": [],
@@ -3789,16 +3819,16 @@
       "id": "epicaimegajam",
       "name": "Epic Games",
       "url": "https://itch.io/jam/2026-epic-ai-megajam",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "c38b033d22ad83484958c5d152a900ada764e7eaf3cfc8c4374132112fe4c252",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "e33b5cca6bcd696c15877737a093560d0e53d91317221060eb5d03331d581bd0",
       "documents": [
         {
           "url": "https://itch.io/jam/2026-epic-ai-megajam",
           "final_url": "https://itch.io/jam/2026-epic-ai-megajam",
-          "hash": "ea03da9354c129069642948a28885b6fe13c1edac0920276a983f675013f68ec",
-          "title": "2026 Epic AI MegaJam - itch.io",
+          "hash": "be658208119f6e751a73a2c937e3339c3579ecfc942c3ce367176654a690d5a9",
+          "title": "2026 Epic AI MegaJam - itch.io Verified Account",
           "kind": "html",
           "dates": [
             {
@@ -3806,7 +3836,7 @@
               "possible_roles": [
                 "inscricao"
               ],
-              "context": "m\nHosted by epicgamesjams · #MegaJam\n2,778\nEntries\nOverview Submissions Submission feed\nSubmissions open from 2026-11-12 05:00:00 to 2026-11-16 07:00:00\nVoting ends in\nyears\nmonths\ndays\nhours\nminutes\nseconds\nSubmission is closed and voting is now in progress\nS",
+              "context": "amesjams Verified Account · #MegaJam\n2,775\nEntries\nOverview Submissions Submission feed\nSubmissions open from 2026-11-12 05:00:00 to 2026-11-16 07:00:00\nVoting ends in\nyears\nmonths\ndays\nhours\nminutes\nseconds\nSubmission is closed and voting is now in progress\nS",
               "requires_review": true
             },
             {
@@ -3814,7 +3844,7 @@
               "possible_roles": [
                 "inscricao"
               ],
-              "context": "ms · #MegaJam\n2,778\nEntries\nOverview Submissions Submission feed\nSubmissions open from 2026-11-12 05:00:00 to 2026-11-16 07:00:00\nVoting ends in\nyears\nmonths\ndays\nhours\nminutes\nseconds\nSubmission is closed and voting is now in progress\nSubmissions are closed.",
+              "context": "nt · #MegaJam\n2,775\nEntries\nOverview Submissions Submission feed\nSubmissions open from 2026-11-12 05:00:00 to 2026-11-16 07:00:00\nVoting ends in\nyears\nmonths\ndays\nhours\nminutes\nseconds\nSubmission is closed and voting is now in progress\nSubmissions are closed.",
               "requires_review": true
             }
           ],
@@ -3832,18 +3862,6 @@
         {
           "url": "https://itch.io/jams",
           "label": "Game Jams",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/games/on-sale",
-          "label": "Games",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/physical-games/on-sale",
-          "label": "Tabletop",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
@@ -3873,7 +3891,7 @@
         },
         {
           "url": "https://itch.io/jam/2026-epic-ai-megajam/entries",
-          "label": "2,778 Entries",
+          "label": "2,775 Entries",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
@@ -3890,15 +3908,15 @@
       "id": "bigfestival2027",
       "name": "gamescom latam / BIG Festival",
       "url": "https://latam.gamescom.global/en/big-festival-en/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "71ecbc4a76f03246170a40bea605afcdcb781cf4a916a02114f2392f3c2d7fdc",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "4f1350a324aaa4c6f16a5c3ab74978faf9109e7e955c3e69272f4c1c594ae981",
       "documents": [
         {
           "url": "https://latam.gamescom.global/en/big-festival-en/",
           "final_url": "https://latam.gamescom.global/en/big-festival-en/",
-          "hash": "375e029a0e828eb0241cce389a9cb5b47164faebf401e7442bae64e13bd89b2b",
+          "hash": "275a4b857f9e760e27dd25c656baa16788f1ef5c4f93d530ea44a050e798cc2e",
           "title": "BIG Festival: the largest gaming festival in the world",
           "kind": "html",
           "dates": [],
@@ -3913,15 +3931,15 @@
       "id": "kowloonkepler",
       "name": "Kepler Interactive",
       "url": "https://kepler-interactive.com/kowloon",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "3999b9d98eb7de576d7a767c21ad9ed69696bd4698c0d237793fed8b6a77f37e",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "cf39cd6f29307cc9136f283a070242e8aa7c1720fb6216bf39b594427a1277e6",
       "documents": [
         {
           "url": "https://kepler-interactive.com/kowloon",
           "final_url": "https://kepler-interactive.com/form",
-          "hash": "26e79634e57cdae177b28c10c3491aa5e493ada3704e2f948de0a64f3942e5a2",
+          "hash": "39816bc5e3aa9dbd991350d5417856f2e26cd9a2584d57b0ba3515d99a1da637",
           "title": "Inbound Form - Kepler Interactive",
           "kind": "html",
           "dates": [],
@@ -3936,7 +3954,7 @@
       "id": "epicmegagrants",
       "name": "Epic Games",
       "url": "https://www.unrealengine.com/megagrants",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "error",
       "error": "robots.txt indisponível ou acesso recusado"
     },
@@ -3944,15 +3962,15 @@
       "id": "googleplaylatam",
       "name": "Google Play",
       "url": "https://google.play/business/programs/indiegames/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "6e1886423f55c18db81b421c74ca9f568bbcb5475b134ea33777ee46c05acefa",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "55a8e119053274c9040bf2b2d9029123aa8eddd99efffdaea78f1ea3b12fed67",
       "documents": [
         {
           "url": "https://google.play/business/programs/indiegames/",
           "final_url": "https://google.play/business/programs/indiegames/",
-          "hash": "5e0f3d4cf261a550ea37458e8fc6927db0db64e2d4815267ba656e6ecd600eec",
+          "hash": "031a60b9084f3d24294a0f385cf690f151cf9decfa992e3052639cc9d7cc8a2d",
           "title": "Indie Games | Google Play Console",
           "kind": "html",
           "dates": [],
@@ -3967,15 +3985,15 @@
       "id": "outersloth",
       "name": "Innersloth",
       "url": "https://www.innersloth.com/outersloth",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "e95c63ab3f8c493dd4d710681b35fc299f8d9c86ca279dcb7cf27d0f5c4c9615",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "c0cddd72c546b6a5fe32a3d41aefef3c2dcc13ffafdb16cd73b340918a8489a1",
       "documents": [
         {
           "url": "https://www.innersloth.com/outersloth",
           "final_url": "https://www.innersloth.com/outersloth/",
-          "hash": "05b96bcdd2d663e1443bf9ffe44d690ce9800ab540317afc5fc0209cea7978c5",
+          "hash": "40309116f606f07b6a1a3e2ce14b318b97073d53f7d26048739cc223a7e14831",
           "title": "Outersloth | Innersloth - Creators of Among Us and The Henry Stickmin Collection!",
           "kind": "html",
           "dates": [],
@@ -3990,15 +4008,15 @@
       "id": "gamedevtvfund",
       "name": "GameDev.tv",
       "url": "https://gamedev.tv/p/indie-game-dev-fund",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "c3d8d5300646cce2d4474268824f43c86bb9cc13e6e82708b951f0db531161bf",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "46516c788ef4e7b1133ea683b656d1242a147da3579ef07188f53f0250c565e8",
       "documents": [
         {
           "url": "https://gamedev.tv/p/indie-game-dev-fund",
           "final_url": "https://gamedev.tv/indie-game-dev-fund",
-          "hash": "f3b652fc2d895df4d6e8cfe17d4e089b8938bda1ea0a4f0a5e3e295eceac4746",
+          "hash": "f28dce0e1dc463022585830bb3a1813db78b45dd8c96bac91bedbb791c438ee5",
           "title": "The Indie Game Dev Fund | GameDev.tv",
           "kind": "html",
           "dates": [],
@@ -4013,15 +4031,15 @@
       "id": "unityhumanity",
       "name": "Unity",
       "url": "https://unity.com/unity-humanity",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "0a0a73fd87ecc8347edb3260dc6b9e3be1882fb3a0d68b12966540201a73faf2",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "899700163ef870039e6535b19b4a92cc683c4c415545d77069e8115fce23cffd",
       "documents": [
         {
           "url": "https://unity.com/unity-humanity",
           "final_url": "https://unity.com/humanity",
-          "hash": "783d5acc73012ed6567cb2fc313c987831fdac87123ce383d83da76a4062a718",
+          "hash": "e40015ca2b6d297b9b8749a95ed909fbac76f7310b4f24467179c469738d9ac9",
           "title": "Unity for Humanity: Grant Application & Program FAQs | Unity",
           "kind": "html",
           "dates": [],
@@ -4038,15 +4056,15 @@
       "id": "galacompetition",
       "name": "Serious Games Society",
       "url": "https://conf.seriousgamessociety.org/competition/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "5ba847c115f973fe9e29db2de649f113426e34cfd2ce17f03d1084f17b36e397",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "1ae6de1a693cbe119aef693d859598aa18009b8f89310d78cabbc6d827e6c402",
       "documents": [
         {
           "url": "https://conf.seriousgamessociety.org/competition/",
           "final_url": "https://conf.seriousgamessociety.org/competition/",
-          "hash": "43e3c4c14a22403c836b62578ec9a0f3aad7e03211159c34260502277ecc0278",
+          "hash": "8301df750ad3f309147a69e7e9342c8b75b61894af09cc9462479ca7a6e6d98a",
           "title": "2025 Serious Games Competition – GALA Conf 2026",
           "kind": "html",
           "dates": [],
@@ -4061,7 +4079,7 @@
       "id": "brasiltapragame",
       "name": "Embratur / Abragames",
       "url": "https://embraturlab.com.br/brasiltapragame/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "error",
       "error": "Página sem conteúdo suficiente; pode exigir JavaScript ou revisão manual"
     },
@@ -4069,15 +4087,15 @@
       "id": "spcine012026",
       "name": "Spcine",
       "url": "https://spcine.com.br/editais-spcine/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "partial",
       "last_success": "2026-11-09T16:57:11-03:00",
-      "content_hash": "dce2006ee2e89713efbc39942aebabbc5286cf77f54c66d1f4e3aab17cd142cc",
+      "content_hash": "b8f9faf51bf51d1002588b1c5ffa26897e942a74a85b4e872e9fd774aa7ec33a",
       "documents": [
         {
           "url": "https://spcine.com.br/editais-spcine/",
           "final_url": "https://spcine.com.br/editais-spcine/",
-          "hash": "8552d24568cc9e9fb599de7a0eb31dd730cf19086559db9eb9ccdbde5fa3625a",
+          "hash": "3fbfd2a3c639c88db65eb981ac071df79350907f3b729dec87b26ecf798d32f7",
           "title": "Editais Spcine - Spcine",
           "kind": "html",
           "dates": [
@@ -4201,12 +4219,6 @@
           "label": "EDITAL",
           "requires_review": true,
           "kind": "document"
-        },
-        {
-          "url": "https://spcine.com.br/wp-content/uploads/2026/07/Anexos-Edital-02_2026_SPCINE-Incubadora-de-Games-2026.zip",
-          "label": "ANEXOS",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
         },
         {
           "url": "https://spcine.com.br/wp-content/uploads/2026/08/Resultado-Quirino-Lab.pdf",
@@ -4507,6 +4519,12 @@
           "label": "ANEXO 8",
           "requires_review": true,
           "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://spcine.com.br/wp-content/uploads/09_anexo_-_edital.02.2024_-_documentos_para_contratacao_com_a_spcine.pdf",
+          "label": "ANEXO 9",
+          "requires_review": true,
+          "kind": "document"
         }
       ],
       "error": "Uma página ou anexo não pôde ser atualizado"
@@ -4515,15 +4533,15 @@
       "id": "sebraegames2026",
       "name": "Sebrae",
       "url": "https://agenciasebrae.com.br/inovacao-e-tecnologia/seu-jogo-esta-pronto-para-ganhar-o-mundo-sebrae-lanca-edital-que-leva-estudios-a-gamescom-2026/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "b0ad853f0b0be172f3bb1624b1bc9cfbd7c5c70ef1300a423ff92b49e10703e8",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "12853926d2f1e39fe060a5c9374bbd816dafd5d49555d0d58cf43a8e42141d7e",
       "documents": [
         {
           "url": "https://agenciasebrae.com.br/inovacao-e-tecnologia/seu-jogo-esta-pronto-para-ganhar-o-mundo-sebrae-lanca-edital-que-leva-estudios-a-gamescom-2026/",
           "final_url": "https://agenciasebrae.com.br/inovacao-e-tecnologia/seu-jogo-esta-pronto-para-ganhar-o-mundo-sebrae-lanca-edital-que-leva-estudios-a-gamescom-2026/",
-          "hash": "6be2e9ca7c6ec4aa59e78c654ded317858fd0d763e06cc821553a9b740c846c5",
+          "hash": "598e267852bcf2e9887a0e33c6143be81f6cdd06c2734f458ed84c8e8a42eb26",
           "title": "Seu jogo está pronto para ganhar o mundo? Sebrae lança edital que leva estúdios à Gamescom 2026 | ASN Nacional - Agência Sebrae de Notícias",
           "kind": "html",
           "dates": [
@@ -4598,8 +4616,8 @@
       "id": "sampagames5",
       "name": "ADE Sampa / Prefeitura de São Paulo",
       "url": "https://prefeitura.sp.gov.br/web/desenvolvimento/w/prefeitura-de-sp-prorroga-inscri%C3%A7%C3%B5es-para-programa-que-investe-r-52-mil-em-at%C3%A9-25-est%C3%BAdios-de-games",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
-      "status": "ok",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
+      "status": "error",
       "last_success": "2026-11-30T19:49:16-03:00",
       "content_hash": "ea9117f448847fb06fdfc91019aa62fc21bc6c1661d39f27151be0a0c6518263",
       "documents": [
@@ -4628,13 +4646,13 @@
           "kind": "candidate_or_listing"
         }
       ],
-      "error": null
+      "error": "robots.txt indisponível ou acesso recusado"
     },
     "facdf2026": {
       "id": "facdf2026",
       "name": "Secretaria de Cultura do DF",
       "url": "https://sufic.cultura.df.gov.br/edital-fac-ii/2026",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "error",
       "error": "Acesso não permitido pelo robots.txt"
     },
@@ -4642,15 +4660,15 @@
       "id": "igf2027",
       "name": "Game Developers Conference",
       "url": "https://igf.com/submission-info/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "a68ce14b0a261e7dc8dc1198ca996ce638cb01cf35e564d59ed389a232dd5ebe",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "f4c95087cafe0cb7fdfa09d75aed40180224f99adcc1353349a8ce6a79ece7d8",
       "documents": [
         {
           "url": "https://igf.com/submission-info/",
           "final_url": "https://igf.com/submission-info/",
-          "hash": "8755b983efd47a0e03e23e9e7f1b04f06140b5a91e0a19643866a5432bff2480",
+          "hash": "d98954ad1f2ef29b196153c8b6f0f807cd63691f60c36d2b5c4f735a2acd0b58",
           "title": "Game Submission Info | Independent Games Festival",
           "kind": "html",
           "dates": [],
@@ -4665,15 +4683,15 @@
       "id": "riofilme5",
       "name": "RioFilme",
       "url": "https://riofilme.com.br/editais/edital-no-5-desenvolvimento-producao-e-distribuicao-de-jogos-eletronicos/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "e2d9a721288119c273a966b9715fa997a2391e1715d4f9b175263c5d38ea01fb",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "fdf5d624013e15a3a8a59b146228760df3590891fbc932db287c9023602ca7e6",
       "documents": [
         {
           "url": "https://riofilme.com.br/editais/edital-no-5-desenvolvimento-producao-e-distribuicao-de-jogos-eletronicos/",
           "final_url": "https://riofilme.com.br/editais/edital-no-5-desenvolvimento-producao-e-distribuicao-de-jogos-eletronicos/",
-          "hash": "61d485376a496d8cc89bccbd846e9f03f1e849e16dd0350a5172f10980079c11",
+          "hash": "ab13d737a2dff7fe9405710ace95a772552bf956a2ad772e39acd1857f3d2fbb",
           "title": "EDITAL Nº 5 - DESENVOLVIMENTO, PRODUÇÃO E DISTRIBUIÇÃO DE JOGOS ELETRÔNICOS - RioFilme",
           "kind": "html",
           "dates": [
@@ -4822,15 +4840,15 @@
       "id": "brdelabs2026",
       "name": "BRDE Labs",
       "url": "https://www.brdelabs.com.br/desafios-2026/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "ffd1d943fb37fc386d974afbf05e06e76b094f6bed3b8e77b676b682d3853e6d",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "16c2cb51de409b1da8f5a3fb3f166901be44bffeed281786b7f7d6fbda854d43",
       "documents": [
         {
           "url": "https://www.brdelabs.com.br/desafios-2026/",
           "final_url": "https://www.brdelabs.com.br/desafios-2026/",
-          "hash": "70c9aacb602ab6539e2920ece6a10c2185cb1dbce55d424efd0b19743319f02b",
+          "hash": "7e21c40d5759c60882565e768c8cc26aba8398867f0cedd8ec448be10e001d9c",
           "title": "Desafios 2026 - BRDE Labs",
           "kind": "html",
           "dates": [
@@ -5162,15 +5180,15 @@
       "id": "finep",
       "name": "Finep — Chamadas públicas",
       "url": "http://www.finep.gov.br/chamadas-publicas",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "7f65f4e8dd45625f9183de02318db3cc8ea3918b576af4f91bd6762c4b12d687",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "b9b87611e570586fbe7bf7e1ac4843a3e7c21f5402c03298a9261ca750331e9f",
       "documents": [
         {
           "url": "http://www.finep.gov.br/chamadas-publicas",
           "final_url": "https://www.finep.gov.br/oportunidades",
-          "hash": "f0daa20a51316f9f65133ccb1e59aba9c79ee4ac4054474f6a36adf6c2028381",
+          "hash": "c764f1b04ed76943e69a5ce913eed3e751c969bcac82d15defba7b38f6f49440",
           "title": "Oportunidades - Finep Home Site Finep Ir para o Twitter / X Ir para o Youtube Ir para o Facebook Ir para o Instagram Ir para o Linkedin",
           "kind": "html",
           "dates": [],
@@ -5185,15 +5203,15 @@
       "id": "sebraegamesportal",
       "name": "Agência Sebrae — Games",
       "url": "https://agenciasebrae.com.br/tag/sebrae-games/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "0f80019e535d77d460265be4409d05174e4b5c5434510345abd5a7f32138ea19",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "6a288c3412d5f4ebd85fd858ddab6d0777ffbcc1be0d5459f3a0f8fec048fc03",
       "documents": [
         {
           "url": "https://agenciasebrae.com.br/tag/sebrae-games/",
           "final_url": "https://agenciasebrae.com.br/tag/sebrae-games/",
-          "hash": "e6bb7e27e1f5f36f436cd3edb90bb38e0a0071cb067840945b2ceb3c04e66605",
+          "hash": "3ef6612941c8bde08a279606afda3bd5a79ce403d77f576cbcf217d26d319504",
           "title": "Sebrae Games | ASN Nacional - Agência Sebrae de Notícias",
           "kind": "html",
           "dates": [],
@@ -5233,15 +5251,15 @@
       "id": "adesampa",
       "name": "ADE Sampa / Hub Sampa Games",
       "url": "https://adesampa.com.br/hubsampagames/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "a0e6b628b5ceeb62cd905c22302c7c62432c8a777a2dbf966e6f949330146062",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "e0b9afcbc7b9341f7e12c07ed782fe6a910763a77731a321e4a708eb9059126d",
       "documents": [
         {
           "url": "https://adesampa.com.br/hubsampagames/",
           "final_url": "https://adesampa.com.br/hubsampagames/",
-          "hash": "37e6d8cd980a1b79c4f61967b2efb855d3c2196c3531a34225090b7637ba9f35",
+          "hash": "974fcac691fd29a59d8fcfc615fa737be26e7ed31496abffe3392acf69ce4532",
           "title": "Hub Sampa Games",
           "kind": "html",
           "dates": [],
@@ -5269,15 +5287,15 @@
       "id": "gamefchange",
       "name": "Games for Change — Oportunidades",
       "url": "https://www.gamesforchange.org/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "c440a0a2be719f3e37719c6218c30838988b426c9dd3b546b537c13e233b70a1",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "894b8439f3b8901b80c8a5fd0d9ffe5fa79ac0745432aed9401b55ea3f501b43",
       "documents": [
         {
           "url": "https://www.gamesforchange.org/",
           "final_url": "https://www.gamesforchange.org/",
-          "hash": "38d181306cc6a76db673a5af39a5cf60dff6f38b5f8dc45257524c32f0b8090f",
+          "hash": "6d5f36698e8e19efe5eb523bbb1b801d23423230c78de7bc53cc6d092e082e12",
           "title": "Home - Games for Change",
           "kind": "html",
           "dates": [
@@ -5346,15 +5364,15 @@
       "id": "itchjams",
       "name": "itch.io — Próximos game jams",
       "url": "https://itch.io/jams/upcoming",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "0c62fce1983d19826aa36f3ed4c989b86d5db32c36022fd1be64b5c2af653a6d",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "c14b7960b2079a1b1dbf45e617f7f6996bc639d8743008ba24d3e8d8d2fd4358",
       "documents": [
         {
           "url": "https://itch.io/jams/upcoming",
           "final_url": "https://itch.io/jams/upcoming",
-          "hash": "94acddf8093fcfbc11d45b7f00346ac291c7300c006f2d0b6e558d3c1d83aa3a",
+          "hash": "9847730253f6b720fa573a3a782da940ef69a492ac8d442dbe33688043f1b8b0",
           "title": "Upcoming Game Jams - itch.io",
           "kind": "html",
           "dates": [],
@@ -5372,18 +5390,6 @@
         {
           "url": "https://itch.io/jams",
           "label": "Game Jams",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/games/on-sale",
-          "label": "Games",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/physical-games/on-sale",
-          "label": "Tabletop",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
@@ -5484,12 +5490,6 @@
           "kind": "candidate_or_listing"
         },
         {
-          "url": "https://itch.io/jam/the-mfg-gamblers-jam",
-          "label": "/jam/the-mfg-gamblers-jam",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
           "url": "https://itch.io/jam/gmtk-2027",
           "label": "/jam/gmtk-2027",
           "requires_review": true,
@@ -5508,32 +5508,8 @@
           "kind": "candidate_or_listing"
         },
         {
-          "url": "https://itch.io/jam/3x3x3-jam",
-          "label": "/jam/3x3x3-jam",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/jam/procjam",
-          "label": "/jam/procjam",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
           "url": "https://itch.io/jam/godot-wild-jam-100",
           "label": "/jam/godot-wild-jam-100",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/jam/the-eye-jam3",
-          "label": "/jam/the-eye-jam3",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/jam/gamedevtv-holiday-jam-2026",
-          "label": "/jam/gamedevtv-holiday-jam-2026",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
@@ -5544,20 +5520,14 @@
           "kind": "candidate_or_listing"
         },
         {
-          "url": "https://itch.io/jam/winter-vn-jam-2026",
-          "label": "/jam/winter-vn-jam-2026",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
           "url": "https://itch.io/jam/yuri-comic-jam-2027",
           "label": "/jam/yuri-comic-jam-2027",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
         {
-          "url": "https://itch.io/jam/7dfps",
-          "label": "/jam/7dfps",
+          "url": "https://itch.io/jam/ai-jam-6",
+          "label": "/jam/ai-jam-6",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
@@ -5574,74 +5544,8 @@
           "kind": "candidate_or_listing"
         },
         {
-          "url": "https://itch.io/jam/public-domain-illustration-jam",
-          "label": "/jam/public-domain-illustration-jam",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/jam/uplifting-game-jam-cash-prizes-10",
-          "label": "/jam/uplifting-game-jam-cash-prizes-10",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/jam/craftpix-indie-jam-2-2026",
-          "label": "/jam/craftpix-indie-jam-2-2026",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
           "url": "https://itch.io/jam/gdko-2027-round-1",
           "label": "/jam/gdko-2027-round-1",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/jam/secret-santa-2026",
-          "label": "/jam/secret-santa-2026",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/jam/ai-jam-6",
-          "label": "/jam/ai-jam-6",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/jam/-pixel-deck-jam-1",
-          "label": "/jam/-pixel-deck-jam-1",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/jam/grassroots-game-jam-2026",
-          "label": "Grassroots Game Jam 2026",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/jam/poetry-jam",
-          "label": "/jam/poetry-jam",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/jam/slow-and-steady-vn-game-jam-1-sprint",
-          "label": "/jam/slow-and-steady-vn-game-jam-1-sprint",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/jam/meat-on-mars",
-          "label": "/jam/meat-on-mars",
-          "requires_review": true,
-          "kind": "candidate_or_listing"
-        },
-        {
-          "url": "https://itch.io/jam/entry-lvl-jam-ii",
-          "label": "/jam/entry-lvl-jam-ii",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
@@ -5652,26 +5556,44 @@
           "kind": "candidate_or_listing"
         },
         {
+          "url": "https://itch.io/jam/quebles-jam-2027",
+          "label": "/jam/quebles-jam-2027",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
           "url": "https://itch.io/jam/jame-gam-christmas-edition",
           "label": "/jam/jame-gam-christmas-edition",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
         {
-          "url": "https://itch.io/jam/glam-jam-iii",
-          "label": "/jam/glam-jam-iii",
+          "url": "https://itch.io/jam/grassroots-game-jam-2026",
+          "label": "/jam/grassroots-game-jam-2026",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
         {
-          "url": "https://itch.io/jam/furries",
-          "label": "Furry Game Jam #3 -  Winter Edition 2027",
+          "url": "https://itch.io/jam/meat-on-mars",
+          "label": "/jam/meat-on-mars",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
         {
-          "url": "https://itch.io/jam/rpg-latam-jam-2026",
-          "label": "/jam/rpg-latam-jam-2026",
+          "url": "https://itch.io/jam/micro-jam-071",
+          "label": "/jam/micro-jam-071",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/the-brainless-merry-music-jam",
+          "label": "/jam/the-brainless-merry-music-jam",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
+          "label": "/jam/tripo-game-jam-chapter-zero",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
@@ -5682,14 +5604,68 @@
           "kind": "candidate_or_listing"
         },
         {
+          "url": "https://itch.io/jam/mini-jame-gam-62",
+          "label": "/jam/mini-jame-gam-62",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/wmj2026",
+          "label": "Winter MelonJam 2026 ❄️🍈",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/glam-jam-iii",
+          "label": "/jam/glam-jam-iii",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/month-of-horror-4",
+          "label": "/jam/month-of-horror-4",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/furries",
+          "label": "Furry Game Jam #3 -  Winter Edition 2027",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/b3agz-jam-2026",
+          "label": "/jam/b3agz-jam-2026",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/improve-my-game-jam-48",
+          "label": "/jam/improve-my-game-jam-48",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/kolide-jam-2026",
+          "label": "/jam/kolide-jam-2026",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/toy-box-jam-2026",
+          "label": "TOY BOX JAM 2026",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
           "url": "https://itch.io/jam/gamedevjs-2027",
           "label": "/jam/gamedevjs-2027",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
         {
-          "url": "https://itch.io/jam/all-tools-allowed-4",
-          "label": "/jam/all-tools-allowed-4",
+          "url": "https://itch.io/jam/tiny-scream-jam",
+          "label": "/jam/tiny-scream-jam",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
@@ -5700,26 +5676,68 @@
           "kind": "candidate_or_listing"
         },
         {
-          "url": "https://itch.io/jam/raise-2026",
-          "label": "/jam/raise-2026",
+          "url": "https://itch.io/jam/slapjam-ai-4",
+          "label": "/jam/slapjam-ai-4",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
         {
-          "url": "https://itch.io/jam/1-bit-jam-16",
-          "label": "/jam/1-bit-jam-16",
+          "url": "https://itch.io/jam/meaningful-games-jam-2026-2-mini-edition",
+          "label": "/jam/meaningful-games-jam-2026-2-mini-edition",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
         {
-          "url": "https://itch.io/jam/mini-jam-225-trains",
-          "label": "/jam/mini-jam-225-trains",
+          "url": "https://itch.io/jam/2027-annual-jam",
+          "label": "/jam/2027-annual-jam",
           "requires_review": true,
           "kind": "candidate_or_listing"
         },
         {
-          "url": "https://itch.io/jam/micro-jam-071",
-          "label": "/jam/micro-jam-071",
+          "url": "https://itch.io/jam/mandarine-game-jam",
+          "label": "/jam/mandarine-game-jam",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/unremarkable-game-jam-3",
+          "label": "/jam/unremarkable-game-jam-3",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/toxic-otome-jam",
+          "label": "/jam/toxic-otome-jam",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/vibegame-ai-game-jam-1",
+          "label": "/jam/vibegame-ai-game-jam-1",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/shoujosei-jam-2027",
+          "label": "/jam/shoujosei-jam-2027",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/bob-game-jam-2026",
+          "label": "/jam/bob-game-jam-2026",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/pirate",
+          "label": "/jam/pirate",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://itch.io/jam/z4597annualgamejam2026",
+          "label": "🎮⚡ Z4597 ANNUAL GAME JAM 2027⚡🎮",
           "requires_review": true,
           "kind": "candidate_or_listing"
         }
@@ -5730,15 +5748,15 @@
       "id": "medialearning",
       "name": "Media & Learning — Concursos",
       "url": "https://media-and-learning.eu/type/competitions/serious-game-award-competition",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "4089d3f2b2969c4259ec32b5d2d7ba1c4c571d739df394a306e29e36a841f404",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "0f52de51689324d882afe5a67044852a27cd7ae0684b035636f6c40b0d6791ad",
       "documents": [
         {
           "url": "https://media-and-learning.eu/type/competitions/serious-game-award-competition",
           "final_url": "https://media-and-learning.eu/serious-game-award-competition/",
-          "hash": "b19781405902e9a5b1c970fa3d03a958edf0b6cb5df08b4542ed89574ff5912d",
+          "hash": "9756ae8f3c4ce51420d6e992a15875af8ac537f362c007fb34251858778915a0",
           "title": "Serious Game Award Competition | Media & Learning Association",
           "kind": "html",
           "dates": [],
@@ -5753,32 +5771,32 @@
       "id": "fapesc",
       "name": "FAPESC",
       "url": "https://fapesc.sc.gov.br/",
-      "last_attempt": "2026-11-30T19:49:16-03:00",
+      "last_attempt": "2026-12-07T20:08:39-03:00",
       "status": "ok",
-      "last_success": "2026-11-30T19:49:16-03:00",
-      "content_hash": "a231e61c568eff35dba8d0beaaa950615a15550f62b970ca170429cad675dcca",
+      "last_success": "2026-12-07T20:08:39-03:00",
+      "content_hash": "122e18ea47b4cf58290335246b90bf770b693a34a494a86b5ebb60bce0797782",
       "documents": [
         {
           "url": "https://fapesc.sc.gov.br/",
           "final_url": "https://fapesc.sc.gov.br/",
-          "hash": "fc994c433b1f06b9abfcde600f1e820cdc824bf8c3f58e16036fdd3e7ec98b90",
+          "hash": "fed1011a7cc683aa7c74ea8583cd4d62060ed3553612a13c10414db146387e1d",
           "title": "Fapesc – Fundação de Amparo à Pesquisa e Inovação do Estado de Santa Catarina",
           "kind": "html",
           "dates": [
             {
-              "date": "2026-11-28",
+              "date": "2026-12-04",
               "possible_roles": [
                 "nao_identificado"
               ],
-              "context": "pital, o encerramento estadual do Programa Nascer, o Super Pitch Day, consolidou a interiorização da inovação\n28/11/2026\nNotícias\nSuper Pitch Day do Programa Nascer ocorre neste sábado, dia 28\nPrimeiro colocado em etapa final do maior projeto de pré-incubação",
+              "context": "eas de programação, arte e game design Crescer, muitas vezes, é aprender a dar linguagem ao que se sente e se\n04/12/2026\nNotícias\nPrêmio Stemmer homenageia destaques da inovação em 2026\nCelebração realizada pela Fapesc contempla oito categorias que colaboram p",
               "requires_review": true
             },
             {
-              "date": "2026-11-27",
+              "date": "2026-12-02",
               "possible_roles": [
                 "nao_identificado"
               ],
-              "context": "mica (Crédito Sebrae) Neste sábado, dia 28, ocorrerá o Super Pitch Day, etapa final da VII Edição do Programa\n27/11/2026\nVEJA MAIS\nCIRCUITO\nFapesc\nQuer ficar por dentro de todos os editais e programas da fapesc?\nInscreva-se na nossa newsletter.\nCADASTRAR\nCADAS",
+              "context": "do Prêmio Inovação Catarinense Professor Caspar Erich Stemmer, distribuído anualmente pela Fundação de Amparo\n02/12/2026\nVEJA MAIS\nCIRCUITO\nFapesc\nQuer ficar por dentro de todos os editais e programas da fapesc?\nInscreva-se na nossa newsletter.\nCADASTRAR\nCADAS",
               "requires_review": true
             }
           ],
@@ -5818,8 +5836,14 @@
           "kind": "candidate_or_listing"
         },
         {
-          "url": "https://fapesc.sc.gov.br/super-pitch-day-do-programa-nascer-ocorre-neste-sabado-dia-28/",
-          "label": "Super Pitch Day do Programa Nascer ocorre neste sábado, dia 28",
+          "url": "https://fapesc.sc.gov.br/programa-do-governo-de-santa-catarina-forma-mais-de-90-criancas-e-adolescentes-na-area-de-games/",
+          "label": "Programa do Governo de Santa Catarina forma mais de 90 crianças e adolescentes na área de games",
+          "requires_review": true,
+          "kind": "candidate_or_listing"
+        },
+        {
+          "url": "https://fapesc.sc.gov.br/premio-stemmer-homenageia-destaques-da-inovacao-em-2026/",
+          "label": "Prêmio Stemmer homenageia destaques da inovação em 2026",
           "requires_review": true,
           "kind": "candidate_or_listing"
         }
@@ -5827,10 +5851,10 @@
       "error": null
     }
   },
-  "last_run": "2026-11-30T19:49:16-03:00",
+  "last_run": "2026-12-07T20:08:39-03:00",
   "discoveries": {
-    "lastRun": "2026-11-30T19:51:11-03:00",
-    "since": "2026-10-01",
+    "lastRun": "2026-12-07T20:10:09-03:00",
+    "since": "2026-10-08",
     "terms": [
       "\"jogos digitais\"",
       "\"jogo digital\"",
@@ -5844,39 +5868,39 @@
     ],
     "items": [
       {
-        "url": "https://pncp.gov.br/app/editais/09048976000109/2026/33",
-        "source": "PNCP",
-        "title": "Edital nº 23/2026",
-        "excerpt": "[Portal de Compras Públicas] - Registro de Preços para eventual e futura contratação de empresa especializada no fornecimento de RECURSOS INSTRUCIONAIS DIGITAIS E TECNOLÓGICOS, destinados aos estudantes e aos profissionais da educação da rede municipal de ensino do MUNICÍPIO DE REMÍGIO/PB, compreendendo: (i) sistema de",
-        "org": "MUNICIPIO DE REMIGIO",
-        "uf": "PB",
-        "date": "2026-12-03",
-        "dateLabel": "Propostas até",
-        "term": "gamificação",
-        "requires_review": true
-      },
-      {
-        "url": "https://pncp.gov.br/app/editais/13915657000120/2026/55",
-        "source": "PNCP",
-        "title": "Edital nº 031/2026",
-        "excerpt": "[LICITANET] - Aquisição de Material de Expediente, Artigos de Armarinho, Material Permanente, Jogos Educativos, Descartáveis e Quadros Escolares,  para suprir as necessidades dos Órgãos, Departamentos e Secretarias Municipais de Abaré/BA, com previsão de fornecimento parcelado, conforme especificações e condições const",
-        "org": "MUNICIPIO DE ABARE",
-        "uf": "BA",
-        "date": "2026-12-09",
-        "dateLabel": "Propostas até",
-        "term": "\"jogos educativos\"",
-        "requires_review": true
-      },
-      {
-        "url": "https://pncp.gov.br/app/editais/46612032000149/2024/324",
-        "source": "PNCP",
-        "title": "Edital de Chamamento Público nº 6 | Processo 347/2024",
-        "excerpt": "EDITAL DE CHAMAMENTO PUBLICO DE ARTE INSTRUTORES  PARA FUTURA E EVENTUAL CONTRATACAO  PARA MINISTRAREM OFICINAS DE VIVENCIAS LUDICAS E GAMIFICACAO",
-        "org": "MUNICIPIO DE MIRASSOL",
+        "url": "https://data.queridodiario.ok.org.br/3522505/2026-12-04/1a315dbc4433b6b06b5a05e990cfe11ec9592634.pdf",
+        "source": "Querido Diário",
+        "title": "Diário oficial de Itapevi",
+        "excerpt": "Jogo – Experiência Digital Inclusiva Pessoa física Ampla concorrência NÃO APTO: Por não atendimento do item 2.1.9 do Anexo I do edital. 2618003 Guilherme de Matos Meneses Itapevi game lab – criando mundos: arte, cultura e jogos digitais Pessoa física Ampla concorrência NÃO APTO: Por não atendimento do item 2.1.9 do Ane",
+        "org": "Itapevi",
         "uf": "SP",
-        "date": "2029-11-08",
-        "dateLabel": "Propostas até",
-        "term": "gamificação",
+        "date": "2026-12-04",
+        "dateLabel": "Publicado em",
+        "term": "\"jogos digitais\"",
+        "requires_review": true
+      },
+      {
+        "url": "https://data.queridodiario.ok.org.br/2910602/2026-12-02/9708494fcb43609a73cdaee81e43f246fdc3bc15.pdf",
+        "source": "Querido Diário",
+        "title": "Diário oficial de Esplanada",
+        "excerpt": "Contrato (termo inicial) Unidade: FUNDO MUNICIPAL DE EDUCAÇÃO Compra/Edital/Aviso: Dispensa nº 025/2026 https://pncp.gov.br/app/editais/13885231000171/2026/165 Categoria do Processo: Compras Receita ou Despesa? Despesa Objeto: AQUISIÇÃO DE JOGO EDUCATIVO XADREZ GIGANTE, DESTINADO À EXECUÇÃO DE PROJETOS VOLTADOS À INCLU",
+        "org": "Esplanada",
+        "uf": "BA",
+        "date": "2026-12-02",
+        "dateLabel": "Publicado em",
+        "term": "\"jogo educativo\"",
+        "requires_review": true
+      },
+      {
+        "url": "https://data.queridodiario.ok.org.br/2704302/2026-12-01/f984cb3c2e6e9a102753ebb11a309eb051cb157b.pdf",
+        "source": "Querido Diário",
+        "title": "Diário oficial de Maceió",
+        "excerpt": "Fomento), bem como demais normas aplicáveis. 1. INFORMAÇÕES GERAIS 1.1 Objeto do edital 1.1.1. Constitui objeto do presente Edital a seleção de projetos culturais de fomento ao audiovisual nos seguintes formatos: curta-metragem, produção de jogos eletrônicos, desenvolvimento de projeto de longa-metragem, cineclube, fes",
+        "org": "Maceió",
+        "uf": "AL",
+        "date": "2026-12-01",
+        "dateLabel": "Publicado em",
+        "term": "\"jogos eletrônicos\"",
         "requires_review": true
       },
       {
@@ -5892,25 +5916,35 @@
         "requires_review": true
       },
       {
-        "url": "https://data.queridodiario.ok.org.br/3304557/2026-11-11/9b3f82d4cd033f235ad3affd49c7b305068946e3.pdf",
+        "url": "https://data.queridodiario.ok.org.br/3118601/2026-11-10/febddec928f124af5a69b9d464204d0d3bf36d72.pdf",
         "source": "Querido Diário",
-        "title": "Diário oficial de Rio de Janeiro",
-        "excerpt": "DE FOMENTO AO AUDIOVISUAL 2026 - 2ª FASE EDITAL Nº 5 - DESENVOLVIMENTO, PRODUÇÃO E DISTRIBUIÇÃO DE JOGOS ELETRÔNICOS EXPEDIENTE DE 10/11/2026 A RioFilme, no uso de suas atribuições, torna pública a lista de propostas preliminarmente HABILITADAS e INA- BILITADAS PARA CONTRATAÇÃO no PROGRAMA DE FOMENTO AO AUDIOVISUAL 202",
-        "org": "Rio de Janeiro",
-        "uf": "RJ",
-        "date": "2026-11-11",
+        "title": "Diário oficial de Contagem",
+        "excerpt": "Pontuação Vai concorrer à cota? Status Valor 71º 592354 Gabriel Marcos De Souza Almeida Gabriel Marcos 90 Pessoa Negra Ampla concorrência R$ 4.500,00 72º 587195 Guilherme Henrique Vieira Premiação De Agentes Cultural Guilherme Cri- ador De Jogos Digitais 90 Pessoa Negra Ampla concorrência R$ 4.500,00 Contagem, 10 de no",
+        "org": "Contagem",
+        "uf": "MG",
+        "date": "2026-11-10",
         "dateLabel": "Publicado em",
-        "term": "\"jogos eletrônicos\"",
+        "term": "\"jogos digitais\"",
+        "requires_review": true
+      },
+      {
+        "url": "https://data.queridodiario.ok.org.br/3118601/2026-10-16/68424aee04106b0db6b224cee5c31b4ad328af6c.pdf",
+        "source": "Querido Diário",
+        "title": "Diário oficial de Contagem",
+        "excerpt": "Pontuação Vai concorrer à cota? Status Valor 71º 592354 Gabriel Marcos De Souza Almeida Gabriel Marcos 90 Pessoa Negra Ampla concorrência R$ 4.500,00 72º 587195 Guilherme Henrique Vieira Premiação De Agentes Cultural Guilherme Criador De Jogos Digitais 90 Pessoa Negra Ampla concorrência R$ 4.500,00 Contagem, 16 de outu",
+        "org": "Contagem",
+        "uf": "MG",
+        "date": "2026-10-16",
+        "dateLabel": "Publicado em",
+        "term": "\"jogos digitais\"",
         "requires_review": true
       }
     ],
     "errors": [
+      "PNCP \"jogos digitais\": Remote end closed connection without response",
+      "PNCP gamificação: Remote end closed connection without response",
       "PNCP \"jogo educativo\": Remote end closed connection without response",
-      "Querido Diário \"jogos digitais\": HTTP Error 503: Service Unavailable",
-      "Querido Diário \"jogo digital\": HTTP Error 503: Service Unavailable",
-      "Querido Diário \"jogos educativos\": HTTP Error 503: Service Unavailable",
-      "Querido Diário \"serious game\": HTTP Error 503: Service Unavailable",
-      "Querido Diário \"jogos sérios\": HTTP Error 503: Service Unavailable"
+      "PNCP \"jogos educativos\": Remote end closed connection without response"
     ]
   }
 }
