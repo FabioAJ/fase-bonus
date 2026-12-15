@@ -310,32 +310,12 @@
     "kind": "candidate_or_listing"
   },
   {
-    "candidate_id": "06b998d2327f444a",
+    "candidate_id": "a57aedc8b47995a4",
     "source_ids": [
       "bhtec"
     ],
-    "url": "https://bhtec.org.br/2025/04/07/conexoes-o-primeiro-programa-de-pos-aceleracao-de-minas-chega-a-2a-edicao-com-bh-tec-e-sebrae-minas/",
-    "label": "/2025/04/07/conexoes-o-primeiro-programa-de-pos-aceleracao-de-minas-chega-a-2a-edicao-com-bh-tec-e-sebrae-minas/",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "35d768e79f810b88",
-    "source_ids": [
-      "bhtec"
-    ],
-    "url": "https://bhtec.org.br/2022/08/31/amamentacao-o-alimento-da-vida-seus-poderes-e-desafios/",
-    "label": "Amamentação: o alimento da vida, seus poderes e desafios",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "e6452bdf89f83f2e",
-    "source_ids": [
-      "bhtec"
-    ],
-    "url": "https://bhtec.org.br/2026/06/02/matchday-transforma-encontros-em-oportunidades-de-inovacao-em-saude-e-energia-atingiu-muito-o-objetivo/",
-    "label": "MatchDay transforma encontros em oportunidades de inovação em saúde e energia: ‘Atingiu muito o objetivo’",
+    "url": "https://bhtec.org.br/2021/02/01/seed-libera-inscricoes-para-microempreendedores-individuais/",
+    "label": "/2021/02/01/seed-libera-inscricoes-para-microempreendedores-individuais/",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -616,6 +596,46 @@
     ],
     "url": "https://goias.gov.br/cultura/pnab/edital-2026-pnab/",
     "label": "Edital Natal do Bem",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "efd4384a6c3ea84a",
+    "source_ids": [
+      "secultgo"
+    ],
+    "url": "https://goias.gov.br/cultura/secult-goias-seleciona-33-profissionais-para-oficina-de-pitching-audiovisual/",
+    "label": "/cultura/secult-goias-seleciona-33-profissionais-para-oficina-de-pitching-audiovisual/",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "fbbb114685bbc842",
+    "source_ids": [
+      "secultgo"
+    ],
+    "url": "https://goias.gov.br/cultura/seis-propostas-goianas-sao-habilitadas-para-o-edital-ocupa-goias-mitsp-2027/",
+    "label": "/cultura/seis-propostas-goianas-sao-habilitadas-para-o-edital-ocupa-goias-mitsp-2027/",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "d3d5ee7dfcf19a04",
+    "source_ids": [
+      "secultgo"
+    ],
+    "url": "https://goias.gov.br/cultura/secult-goias-recebe-premio-diamante-em-tres-eixos-no-programa-de-compliance-publico-2026/",
+    "label": "/cultura/secult-goias-recebe-premio-diamante-em-tres-eixos-no-programa-de-compliance-publico-2026/",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "f4bcb8ab53fe5eb8",
+    "source_ids": [
+      "secultgo"
+    ],
+    "url": "https://goias.gov.br/cultura/pnab-2026-divulgado-resultado-final-de-habilitados-do-edital-ocupa-goias-brasilidades-futuros/",
+    "label": "/cultura/pnab-2026-divulgado-resultado-final-de-habilitados-do-edital-ocupa-goias-brasilidades-futuros/",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -1160,12 +1180,22 @@
     "kind": "document"
   },
   {
-    "candidate_id": "f26012c6d87a85e1",
+    "candidate_id": "b2fdb410a6eff653",
     "source_ids": [
       "bndesdiversidade"
     ],
-    "url": "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-e-MME-lancam-edital-de-R$-100-mi-para-climatizacao-e-eficiencia-energetica-de-escolas-publicas-da-Bacia-do-Rio-Doce/",
-    "label": "Socioambiental  BNDES e MME lançam edital de R$ 100 mi para climatização e eficiência energética de escolas públicas da Bacia do Rio Doce  5 min",
+    "url": "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-lanca-premio-literario-no-aniversario-do-Museu-da-Cultura-Hip-Hop-00001/",
+    "label": "BNDES lança prêmio literário no aniversário do Museu da Cultura Hip Hop",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "68cae18a400a8b90",
+    "source_ids": [
+      "bndesdiversidade"
+    ],
+    "url": "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-apoia-entrega-de-Embraer-E195-E2-a-Latam-por-meio-de-financiamento-a-exportacao/",
+    "label": "Indústria  BNDES apoia entrega de Embraer E195-E2 à Latam por meio de financiamento à exportação  2 min",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -1176,6 +1206,16 @@
     ],
     "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/presidente-lula-regulamenta-marco-legal-dos-jogos-eletronicos-e-anuncia-medidas-de-apoio-ao-setor",
     "label": "Compartilhe por LinkedIn",
+    "requires_review": true,
+    "kind": "candidate_or_listing"
+  },
+  {
+    "candidate_id": "31dc37015499f2b9",
+    "source_ids": [
+      "rioinvest"
+    ],
+    "url": "https://riofilme.com.br/noticias/riofilme-registra-aumento-de-44-nas-inscricoes-do-programa-de-fomento-ao-audiovisual-carioca-2026/",
+    "label": "/noticias/riofilme-registra-aumento-de-44-nas-inscricoes-do-programa-de-fomento-ao-audiovisual-carioca-2026/",
     "requires_review": true,
     "kind": "candidate_or_listing"
   },
@@ -1648,16 +1688,6 @@
     "label": "Leia o edital",
     "requires_review": true,
     "kind": "document"
-  },
-  {
-    "candidate_id": "411ddedcefc5b2ce",
-    "source_ids": [
-      "cybersec2026"
-    ],
-    "url": "https://cybersecgames.com/pages/cybersec-games-night-2026",
-    "label": "Book your place!",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
   },
   {
     "candidate_id": "e7b1de64d048ea7b",
@@ -3402,16 +3432,6 @@
     ],
     "url": "https://fapesc.sc.gov.br/programa-do-governo-de-santa-catarina-forma-mais-de-90-criancas-e-adolescentes-na-area-de-games/",
     "label": "Programa do Governo de Santa Catarina forma mais de 90 crianças e adolescentes na área de games",
-    "requires_review": true,
-    "kind": "candidate_or_listing"
-  },
-  {
-    "candidate_id": "aa4c1138ce8719da",
-    "source_ids": [
-      "fapesc"
-    ],
-    "url": "https://fapesc.sc.gov.br/premio-stemmer-homenageia-destaques-da-inovacao-em-2026/",
-    "label": "Prêmio Stemmer homenageia destaques da inovação em 2026",
     "requires_review": true,
     "kind": "candidate_or_listing"
   }
